@@ -4,7 +4,7 @@ import { promisify } from 'node:util';
 const ejecutar = promisify(execFile);
 
 const DIAS3 = 3 * 864e5;
-const SMN = 'https://correo1.conagua.gob.mx/feedsmn/feedalert.aspx';
+const SMN = 'https://smn.conagua.gob.mx/tools/PHP/feedsmn/cap.php';
 const BUSQUEDAS = ['"Protección Civil" México when:3d', 'CENAPRED when:3d', '"Coordinación Nacional de Protección Civil" when:3d'];
 
 async function bajar(url) {
@@ -52,11 +52,18 @@ async function smn() {
   const indice = await bajar(SMN);
   let docs = /<(\w+:)?alert[\s>]/.test(indice) ? [indice] : [];
   if (!docs.length) {
-    const enlaces = [...indice.matchAll(/<link[^>]*?(?:href="([^"]+)"[^>]*>|>([^<]+)<\/link>)/g)]
-      .map(m => limpio(m[1] || m[2])).filter(u => /^https?:/.test(u) && /cap|alert|\.xml/i.test(u) && u !== SMN);
-    const res = await Promise.allSettled(enlaces.slice(0, 30).map(bajar));
+    const todos = [...new Set(indice.match(/[^\s"'<>=()]+_cap\.xml/g) || [])].map(u => new URL(u, SMN).href);
+    // Sin enlaces no se puede saber si hay alertas: mejor fallar que decir "no hay ninguna"
+    if (!todos.length) throw new Error('Formato no reconocido: ' + indice.slice(0, 300));
+    // Las 15 más recientes de cada tipo de aviso (número o fecha más alta)
+    const tipos = {};
+    for (const u of todos.sort((x, y) => y.localeCompare(x, 'es', { numeric: true })))
+      (tipos[u.split('/').pop().replace(/[-_]\d.*$/, '')] ||= []).push(u);
+    const enlaces = Object.values(tipos).flatMap(l => l.slice(0, 15));
+    const res = await Promise.allSettled(enlaces.map(bajar));
     docs = res.filter(r => r.status === 'fulfilled').map(r => r.value);
-    if (enlaces.length && !docs.length) throw new Error('No se pudo leer ninguna alerta');
+    if (!docs.length) throw new Error('No se pudo leer ninguna alerta');
+    console.log('Documentos leídos:', docs.length, 'de', enlaces.length);
   }
   const alertas = docs.flatMap(d => d.match(/<((?:\w+:)?alert)[\s>][\s\S]*?<\/\1>/g) || [])
     .filter(a => vigente(Date.parse(campo(a, 'sent'))));
