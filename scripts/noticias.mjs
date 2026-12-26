@@ -48,6 +48,28 @@ async function noticias() {
   console.log('Noticias:', lista.length);
 }
 
+// Vencida: su última fecha "expires" ya pasó
+const vencida = a => {
+  const f = [...a.matchAll(/<(?:\w+:)?expires>([^<]+)</g)].map(m => Date.parse(m[1]));
+  return f.length > 0 && Math.max(...f) < Date.now();
+};
+// Los contornos traen miles de puntos. Se quitan los que no cambian la forma (tolerancia aprox. 1 km)
+function reducir(p) {
+  const xy = p.map(q => q.split(',').map(Number)), deja = new Set([0, p.length - 1]), pila = [[0, p.length - 1]];
+  while (pila.length) {
+    const [i, j] = pila.pop(), [ax, ay] = xy[i], dx = xy[j][0] - ax, dy = xy[j][1] - ay, largo = dx * dx + dy * dy;
+    let max = 0, k = 0;
+    for (let m = i + 1; m < j; m++) {
+      const t = largo ? Math.max(0, Math.min(1, ((xy[m][0] - ax) * dx + (xy[m][1] - ay) * dy) / largo)) : 0;
+      const d = Math.hypot(xy[m][0] - ax - t * dx, xy[m][1] - ay - t * dy);
+      if (d > max) { max = d; k = m; }
+    }
+    if (max > 0.01) { deja.add(k); pila.push([i, k], [k, j]); }
+  }
+  return p.filter((_, i) => deja.has(i));
+}
+const aligerar = a => a.replace(/(<(?:\w+:)?polygon>)([^<]+)/g, (_, etiqueta, texto) => etiqueta + reducir(texto.trim().split(/\s+/)).join(' '));
+
 async function smn() {
   const indice = await bajar(SMN);
   let docs = /<(\w+:)?alert[\s>]/.test(indice) ? [indice] : [];
@@ -66,7 +88,8 @@ async function smn() {
     console.log('Documentos leídos:', docs.length, 'de', enlaces.length);
   }
   const alertas = docs.flatMap(d => d.match(/<((?:\w+:)?alert)[\s>][\s\S]*?<\/\1>/g) || [])
-    .filter(a => vigente(Date.parse(campo(a, 'sent'))));
+    .filter(a => vigente(Date.parse(campo(a, 'sent'))) && !vencida(a))
+    .map(aligerar);
   await writeFile('datos/smn.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<feed generado="${Date.now()}">\n${alertas.join('\n')}\n</feed>\n`);
   console.log('Alertas SMN:', alertas.length);
 }
