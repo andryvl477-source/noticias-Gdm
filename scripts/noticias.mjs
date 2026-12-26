@@ -1,13 +1,23 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+const ejecutar = promisify(execFile);
 
 const DIAS3 = 3 * 864e5;
 const SMN = 'https://correo1.conagua.gob.mx/feedsmn/feedalert.aspx';
 const BUSQUEDAS = ['"Protección Civil" México when:3d', 'CENAPRED when:3d', '"Coordinación Nacional de Protección Civil" when:3d'];
 
 async function bajar(url) {
-  const r = await fetch(url, { headers: { 'User-Agent': 'VIGIA-noticias/1.0' }, signal: AbortSignal.timeout(20000) });
-  if (!r.ok) throw new Error(r.status + ' ' + url);
-  return r.text();
+  try {
+    const r = await fetch(url, { headers: { 'User-Agent': 'VIGIA-noticias/1.0' }, signal: AbortSignal.timeout(20000) });
+    if (!r.ok) throw new Error(r.status + ' ' + url);
+    return await r.text();
+  } catch (e) {
+    console.warn('fetch falló:', e.cause?.code || e.cause?.message || e.message, url);
+    // Segundo intento con curl; si también falla, su mensaje explica la causa
+    const { stdout } = await ejecutar('curl', ['-fsSL', '--max-time', '30', '--retry', '2', '-A', 'Mozilla/5.0 (VIGIA-noticias)', url], { maxBuffer: 2e7 });
+    return stdout;
+  }
 }
 const limpio = s => (s || '').replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
   .replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&amp;/g, '&').trim();
