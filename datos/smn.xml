@@ -1,13 +1,134 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed generado="1798381427456">
+<feed generado="1798400178629">
 <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>avisossmn-frentefrio-4712</identifier>
+    <identifier>avisossmn-lluvias-527</identifier>
+    <sender>smn.conagua.gob.mx</sender>
+    <sent>2026-12-27T10:35:00-06:00</sent>
+    <status>Actual</status>
+    <msgType>Alert</msgType>
+    <scope>Public</scope>
+    <code>01</code>
+    <info>
+        <language>es-MX</language>
+        <category>Met</category>
+        <event>Aviso de Lluvias</event>
+        <responseType>Execute</responseType>
+        <urgency>Future</urgency>
+        <severity>Moderate</severity>
+        <certainty>Possible</certainty>
+        <effective>2026-12-27T10:35:00-06:00</effective>
+        <expires>2026-12-28T06:00:00-06:00</expires>
+        <senderName>Servicio Meteorológico Nacional</senderName>
+        <headline>Frente frío núm. 15</headline>
+        <description>Se pronostican lluvias puntuales muy fuertes (50 a 75 mm) en Quintana Roo (centro y sur).</description>
+        <instruction>Extremar precauciones a la población en general en las zonas de los estados mencionados y atender las recomendaciones emitidas por las autoridades del Sistema Nacional de Protección Civil, en cada entidad.</instruction>
+        <web>https://smn.conagua.gob.mx/</web>
+        <contact>webmaster.smn@conagua.gob.mx</contact>
+        <parameter>
+            <valueName>Elaboró</valueName>
+            <value>Oscar Isaac  Rascón López</value>
+        </parameter>
+        <parameter>
+            <valueName>Revisó</valueName>
+            <value>Mónica Jiménez</value>
+        </parameter>
+        <parameter>
+            <valueName>layer:Google:Region:0.1</valueName>
+            <value>Golfo de México, Pacifico Sur, Mesa de Norte</value>
+        </parameter>
+        <area>
+            <areaDesc>QROO</areaDesc>
+            <polygon>18.45698,-88.67615 18.52910,-88.39462 18.51823,-88.24356 18.47265,-88.20648 18.44399,-88.01010 18.35974,-87.99225 18.22544,-87.99362 18.18239,-87.90299 18.20411,-87.84283 18.32197,-87.82376 18.41832,-87.76379 18.49732,-87.76191 18.53902,-87.74063 18.70759,-87.71262 18.75622,-87.67221 18.93966,-87.62743 19.08622,-87.54904 19.20815,-87.53718 19.31189,-87.44532 19.32639,-87.48925 19.29609,-87.55621 19.24012,-87.61199 19.26984,-87.57782 19.17715,-87.63776 19.18985,-87.67082 19.22046,-87.68614 19.26680,-87.65980 19.29518,-87.66907 19.37343,-87.63596 19.39671,-87.60532 19.42905,-87.53554 19.41857,-87.54790 19.39992,-87.54147 19.39419,-87.56476 19.39400,-87.52848 19.46903,-87.44020 19.59817,-87.41006 19.64802,-87.45445 19.59600,-87.45170 19.59013,-87.50479 19.57640,-87.50990 19.57070,-87.49240 19.54050,-87.52570 19.56196,-87.53146 19.56610,-87.55042 19.55410,-87.61008 19.50100,-87.66950 19.52940,-87.66380 19.53047,-87.68724 19.53755,-87.66936 19.56936,-87.67678 19.55021,-87.70199 19.57306,-87.70758 19.59948,-87.74847 19.66108,-87.74296 19.68814,-87.64916 19.63426,-87.66069 19.62622,-87.68940 19.61649,-87.66678 19.68803,-87.64281 19.79026,-87.57866 19.80847,-87.55460 19.79573,-87.54524 19.80690,-87.49772 19.85527,-87.47433 19.85839,-87.45937 19.89021,-87.44745 19.89409,-87.46364 19.94507,-87.46740 19.91523,-87.43531 19.88826,-87.43116 19.83698,-87.45202 19.83584,-87.47250 19.80130,-87.48719 19.78023,-87.46962 19.81875,-87.47387 19.83905,-87.44856 19.88574,-87.42992 19.97972,-87.46793 20.01287,-87.76428 18.45698,-88.67615</polygon>
+<polygon>19.18639,-87.64708 19.18639,-87.64708</polygon>
+<polygon>19.19306,-87.63402 19.19306,-87.63402</polygon>
+<polygon>19.20272,-87.63104 19.20272,-87.63104</polygon>
+<polygon>19.21554,-87.65202 19.23603,-87.61456 19.21554,-87.65202</polygon>
+<polygon>19.23506,-87.60603 19.23506,-87.60603</polygon>
+<polygon>19.33457,-87.47127 19.32701,-87.46471 19.33457,-87.47127</polygon>
+<polygon>19.37081,-87.51843 19.33541,-87.47927 19.37081,-87.51843</polygon>
+<polygon>19.39734,-87.57353 19.39734,-87.57353</polygon>
+<polygon>19.41168,-87.55551 19.41168,-87.55551</polygon>
+<polygon>19.50469,-87.66185 19.50469,-87.66185</polygon>
+<polygon>19.50981,-87.66187 19.50981,-87.66187</polygon>
+<polygon>19.56520,-87.57742 19.56520,-87.57742</polygon>
+<polygon>19.57687,-87.56752 19.57687,-87.56752</polygon>
+<polygon>19.58045,-87.56257 19.58045,-87.56257</polygon>
+<polygon>19.58348,-87.55855 19.58348,-87.55855</polygon>
+<polygon>19.58698,-87.64852 19.58698,-87.64852</polygon>
+<polygon>19.58767,-87.66011 19.58767,-87.66011</polygon>
+<polygon>19.58799,-87.63907 19.58799,-87.63907</polygon>
+<polygon>19.59034,-87.71305 19.58741,-87.67546 19.59034,-87.71305</polygon>
+<polygon>19.59262,-87.49933 19.59262,-87.49933</polygon>
+<polygon>19.59514,-87.49391 19.59514,-87.49391</polygon>
+<polygon>19.60361,-87.49441 19.60231,-87.47836 19.60361,-87.49441</polygon>
+<polygon>19.60891,-87.49597 19.60891,-87.49597</polygon>
+<polygon>19.60583,-87.52351 19.60583,-87.52351</polygon>
+<polygon>19.62372,-87.52082 19.62372,-87.52082</polygon>
+<polygon>19.64423,-87.68162 19.64423,-87.68162</polygon>
+<polygon>19.64502,-87.70002 19.64502,-87.70002</polygon>
+<polygon>19.64879,-87.71345 19.64879,-87.71345</polygon>
+<polygon>19.70427,-87.47819 19.70003,-87.46786 19.70427,-87.47819</polygon>
+<polygon>19.70489,-87.47959 19.70489,-87.47959</polygon>
+<polygon>19.71056,-87.50595 19.70463,-87.47974 19.71056,-87.50595</polygon>
+<polygon>19.59770,-87.46465 19.59770,-87.46465</polygon>
+<polygon>19.59778,-87.45869 19.59778,-87.45869</polygon>
+<polygon>19.60074,-87.47258 19.59918,-87.46221 19.60074,-87.47258</polygon>
+<polygon>19.61278,-87.46702 19.61278,-87.46702</polygon>
+<polygon>19.69470,-87.46427 19.69470,-87.46427</polygon>
+<polygon>19.69593,-87.46861 19.69593,-87.46861</polygon>
+        </area>
+    </info>
+</alert>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>avisossmn-lluvias-526</identifier>
+    <sender>smn.conagua.gob.mx</sender>
+    <sent>2026-12-27T10:30:00-06:00</sent>
+    <status>Actual</status>
+    <msgType>Alert</msgType>
+    <scope>Public</scope>
+    <code>01</code>
+    <info>
+        <language>es-MX</language>
+        <category>Met</category>
+        <event>Aviso de Lluvias</event>
+        <responseType>Execute</responseType>
+        <urgency>Future</urgency>
+        <severity>Moderate</severity>
+        <certainty>Possible</certainty>
+        <effective>2026-12-27T10:30:00-06:00</effective>
+        <expires>2026-12-28T06:00:00-06:00</expires>
+        <senderName>Servicio Meteorológico Nacional</senderName>
+        <headline>Frente frío núm. 15</headline>
+        <description>Se pronostican lluvias puntuales intensas (75 a 150 mm) en Veracruz (sur), Oaxaca (este), Chiapas (norte) y Tabasco (oeste y sur).</description>
+        <instruction>Extremar precauciones a la población en general en las zonas de los estados mencionados y atender las recomendaciones emitidas por las autoridades del Sistema Nacional de Protección Civil, en cada entidad.</instruction>
+        <web>https://smn.conagua.gob.mx/</web>
+        <contact>webmaster.smn@conagua.gob.mx</contact>
+        <parameter>
+            <valueName>Elaboró</valueName>
+            <value>Oscar Isaac  Rascón López</value>
+        </parameter>
+        <parameter>
+            <valueName>Revisó</valueName>
+            <value>Mónica Jiménez</value>
+        </parameter>
+        <parameter>
+            <valueName>layer:Google:Region:0.1</valueName>
+            <value>Golfo de México, Pacifico Sur, Mesa de Norte</value>
+        </parameter>
+        <area>
+            <areaDesc>CHIS, OAX, TAB, VER</areaDesc>
+            <polygon>18.42571,-95.81726 17.52882,-95.10864 16.63619,-95.33935 16.64491,-93.84521 17.13899,-93.33984 17.54797,-92.46643 17.99261,-92.68066 18.42571,-93.13660 18.44201,-93.18923 18.43117,-93.18898 18.44318,-93.19301 18.43092,-93.20520 18.44697,-93.21387 18.41243,-93.51005 18.21292,-94.12943 18.16410,-94.35421 18.15232,-94.50123 18.17031,-94.56193 18.20404,-94.60700 18.28713,-94.62310 18.39389,-94.73653 18.53858,-94.81657 18.55445,-94.98795 18.57234,-95.03381 18.64191,-95.07953 18.65249,-95.12164 18.67429,-95.13074 18.70974,-95.18898 18.71206,-95.47812 18.72825,-95.61722 18.42571,-95.81726</polygon>
+        </area>
+    </info>
+</alert>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+        <identifier>avisossmn-frentefrio-4713</identifier>
         <sender>webmaster.smn@conagua.gob.mx</sender>
-        <sent>2026-12-26T22:00:00-06:00</sent>
+        <sent>2026-12-27T10:00:00-06:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <scope>Public</scope>
-        <code>4712</code>
+        <code>4713</code>
         <info>
             <language>es-MX</language>
             <category>Met</category>
@@ -16,21 +137,21 @@
             <urgency>Future</urgency>
             <severity>Severe</severity>
             <certainty>Possible</certainty>
-            <effective>2026-12-26T22:00:00-06:00</effective>
-            <expires>2026-12-27T10:00:00-06:00</expires>
+            <effective>2026-12-27T10:00:00-06:00</effective>
+            <expires>2026-12-27T22:00:00-06:00</expires>
             <senderName>Servicio Meteorológico Nacional</senderName>
-            <headline>LA MASA DE AIRE POLAR QUE IMPULSA AL FRENTE FRÍO NÚM. 14 MANTENDRÁ VIENTO DE COMPONENTE NORTE EN EL ISTMO Y GOLFO DE TEHUANTEPEC</headline>
-            <description>Viento de componente norte con rachas de 80 a 100 km/h y oleaje elevado en el istmo y golfo de Tehuantepec.</description>
+            <headline>FRENTE FRÍO NÚM. 15 Y MASA DE AIRE FRÍO</headline>
+            <description>Evento de “Norte” de 80 a 90 km/h con rachas de 100 a 120 km/h y oleaje de 4.0 a 5.0 metros de altura en el istmo y golfo de Tehuantepec; de 50 a 60 km/h con rachas de 70 a 90 km/h en Tamaulipas y Veracruz.</description>
             <instruction>Extremar precauciones a la población en general en las zonas de los estados mencionados y atender las recomendaciones emitidas por las autoridades del Sistema Nacional de Protección Civil, en cada entidad.</instruction>
             <web>https://smn.conagua.gob.mx/</web>
             <contact>webmaster.smn@conagua.gob.mx</contact>
             <parameter>
                 <valueName>Elaboró</valueName>
-                <value>Bárbara Cinthya  San Cristobal Araujo</value>
+                <value>Graciela Elizabeth  Ramos García</value>
             </parameter>
             <parameter>
                 <valueName>Revisó</valueName>
-                <value>Ismael Marcelo</value>
+                <value>Mónica JIménez</value>
             </parameter>
             <parameter>
                 <valueName>layer:Google:Region:0.1</valueName>
@@ -41,8 +162,9 @@
                 <value>NO</value>
             </parameter>
             <area>
-               <areaDesc>CHIS, OAX</areaDesc>
-                <polygon>16.51230,-95.70190 16.05885,-95.53711 16.03454,-95.37450 16.08164,-95.35041 16.10740,-95.27566 16.12113,-95.28005 16.13334,-95.24749 16.15622,-95.23487 16.15991,-95.19829 16.14565,-95.20253 16.17061,-95.20290 16.16775,-95.15146 16.18865,-95.14234 16.18336,-95.07013 16.21454,-94.83185 16.19197,-94.54076 16.13061,-94.29478 15.98564,-93.96004 15.97941,-93.90678 15.89652,-93.74898 15.76205,-93.55174 15.74187,-93.41675 16.67024,-93.63648 16.90164,-95.09766 16.51230,-95.70190</polygon>
+               <areaDesc>CHIS, OAX, TAMPS, VER</areaDesc>
+                <polygon>23.04941,-98.20129 21.57572,-97.98157 20.73043,-97.53662 20.26735,-97.15759 18.50045,-95.87769 18.32846,-95.43274 17.96828,-94.60877 17.82715,-94.12537 18.17717,-94.19128 18.18797,-94.24050 18.15061,-94.47180 18.16779,-94.55654 18.20404,-94.60700 18.28713,-94.62310 18.39115,-94.73432 18.49524,-94.80102 18.54812,-94.90276 18.55445,-94.98795 18.57549,-95.04028 18.64018,-95.07987 18.67227,-95.14160 18.71076,-95.36741 18.73108,-95.62896 18.79541,-95.75038 18.83250,-95.86227 18.87812,-95.92003 18.90623,-95.94124 19.00743,-95.96622 19.05614,-96.01708 19.08148,-96.08702 19.14303,-96.10003 19.33089,-96.30038 19.84920,-96.44950 19.95451,-96.55171 20.00521,-96.57433 20.07041,-96.63195 20.61429,-97.14461 20.70033,-97.19432 20.73968,-97.19383 20.83028,-97.22839 21.00728,-97.36084 21.12706,-97.38113 21.23090,-97.42024 21.39650,-97.42676 21.56068,-97.32818 21.77079,-97.56433 21.97134,-97.70729 22.11771,-97.77178 22.55790,-97.88818 22.79032,-97.78895 22.89265,-97.76609 23.06421,-97.76143 23.18550,-97.82227 23.83026,-97.77832 24.52923,-97.67094 24.99073,-97.55859 25.80453,-97.16309 25.84188,-97.42737 23.04941,-98.20129</polygon>
+<polygon>15.97632,-95.43823 15.99971,-95.42413 16.02069,-95.36818 16.04635,-95.37804 16.07852,-95.35465 16.10740,-95.27566 16.12113,-95.28005 16.13334,-95.24749 16.15622,-95.23487 16.15991,-95.19829 16.14565,-95.20253 16.17061,-95.20290 16.16749,-95.15221 16.18865,-95.14234 16.18336,-95.07013 16.21454,-94.83185 16.19513,-94.56474 16.16689,-94.41597 16.10608,-94.22652 15.98564,-93.96004 15.98268,-93.91602 15.94909,-93.84166 16.23701,-93.69690 16.36231,-93.94409 16.52563,-94.12537 16.62040,-94.85046 16.44786,-95.36133 16.09456,-95.43823 15.97632,-95.43823</polygon>
             </area>
             </info>
             </alert>
