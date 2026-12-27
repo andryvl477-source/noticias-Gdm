@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed generado="1798331694446">
+<feed generado="1798354798193">
 <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>avisossmn-frentefrio-4711</identifier>
+        <identifier>avisossmn-frentefrio-4712</identifier>
         <sender>webmaster.smn@conagua.gob.mx</sender>
-        <sent>2026-12-26T10:00:00-06:00</sent>
+        <sent>2026-12-26T22:00:00-06:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <scope>Public</scope>
-        <code>4711</code>
+        <code>4712</code>
         <info>
             <language>es-MX</language>
             <category>Met</category>
@@ -16,21 +16,21 @@
             <urgency>Future</urgency>
             <severity>Severe</severity>
             <certainty>Possible</certainty>
-            <effective>2026-12-26T10:00:00-06:00</effective>
-            <expires>2026-12-26T22:00:00-06:00</expires>
+            <effective>2026-12-26T22:00:00-06:00</effective>
+            <expires>2026-12-27T10:00:00-06:00</expires>
             <senderName>Servicio Meteorológico Nacional</senderName>
-            <headline>MASA DE AIRE POLAR ASOCIADA AL FRENTE FRÍO NÚM. 14</headline>
-            <description>Viento de componente norte con rachas de 80 a 100 km/h en el istmo y golfo de Tehuantepec.</description>
+            <headline>LA MASA DE AIRE POLAR QUE IMPULSA AL FRENTE FRÍO NÚM. 14 MANTENDRÁ VIENTO DE COMPONENTE NORTE EN EL ISTMO Y GOLFO DE TEHUANTEPEC</headline>
+            <description>Viento de componente norte con rachas de 80 a 100 km/h y oleaje elevado en el istmo y golfo de Tehuantepec.</description>
             <instruction>Extremar precauciones a la población en general en las zonas de los estados mencionados y atender las recomendaciones emitidas por las autoridades del Sistema Nacional de Protección Civil, en cada entidad.</instruction>
             <web>https://smn.conagua.gob.mx/</web>
             <contact>webmaster.smn@conagua.gob.mx</contact>
             <parameter>
                 <valueName>Elaboró</valueName>
-                <value>Elizabeth Ramos</value>
+                <value>Bárbara Cinthya  San Cristobal Araujo</value>
             </parameter>
             <parameter>
                 <valueName>Revisó</valueName>
-                <value>Mónica JIménez</value>
+                <value>Ismael Marcelo</value>
             </parameter>
             <parameter>
                 <valueName>layer:Google:Region:0.1</valueName>
@@ -42,7 +42,7 @@
             </parameter>
             <area>
                <areaDesc>CHIS, OAX</areaDesc>
-                <polygon>16.29715,-95.65434 15.96074,-95.53769 15.97592,-95.43533 15.99971,-95.42413 16.02069,-95.36818 16.04635,-95.37804 16.08164,-95.35041 16.10740,-95.27566 16.12113,-95.28005 16.13334,-95.24749 16.15622,-95.23487 16.15991,-95.19829 16.14565,-95.20253 16.17061,-95.20290 16.16775,-95.15146 16.18865,-95.14234 16.18336,-95.07013 16.21454,-94.83185 16.19513,-94.56474 16.13061,-94.29478 15.98564,-93.96004 15.97651,-93.89981 15.88021,-93.72247 15.70452,-93.47600 15.70575,-93.41314 16.59218,-93.67681 16.76057,-95.12700 16.29715,-95.65434</polygon>
+                <polygon>16.51230,-95.70190 16.05885,-95.53711 16.03454,-95.37450 16.08164,-95.35041 16.10740,-95.27566 16.12113,-95.28005 16.13334,-95.24749 16.15622,-95.23487 16.15991,-95.19829 16.14565,-95.20253 16.17061,-95.20290 16.16775,-95.15146 16.18865,-95.14234 16.18336,-95.07013 16.21454,-94.83185 16.19197,-94.54076 16.13061,-94.29478 15.98564,-93.96004 15.97941,-93.90678 15.89652,-93.74898 15.76205,-93.55174 15.74187,-93.41675 16.67024,-93.63648 16.90164,-95.09766 16.51230,-95.70190</polygon>
             </area>
             </info>
             </alert>
