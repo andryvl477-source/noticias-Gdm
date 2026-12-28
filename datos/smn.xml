@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed generado="1798414863458">
+<feed generado="1798437441554">
 <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
     <identifier>avisossmn-lluvias-527</identifier>
     <sender>smn.conagua.gob.mx</sender>
@@ -122,13 +122,13 @@
     </info>
 </alert>
 <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>avisossmn-frentefrio-4713</identifier>
+        <identifier>avisossmn-frentefrio-4715</identifier>
         <sender>webmaster.smn@conagua.gob.mx</sender>
-        <sent>2026-12-27T10:00:00-06:00</sent>
+        <sent>2026-12-27T22:00:00-06:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <scope>Public</scope>
-        <code>4713</code>
+        <code>4715</code>
         <info>
             <language>es-MX</language>
             <category>Met</category>
@@ -137,21 +137,21 @@
             <urgency>Future</urgency>
             <severity>Severe</severity>
             <certainty>Possible</certainty>
-            <effective>2026-12-27T10:00:00-06:00</effective>
-            <expires>2026-12-27T22:00:00-06:00</expires>
+            <effective>2026-12-27T22:00:00-06:00</effective>
+            <expires>2026-12-28T10:00:00-06:00</expires>
             <senderName>Servicio Meteorológico Nacional</senderName>
-            <headline>FRENTE FRÍO NÚM. 15 Y MASA DE AIRE FRÍO</headline>
-            <description>Evento de “Norte” de 80 a 90 km/h con rachas de 100 a 120 km/h y oleaje de 4.0 a 5.0 metros de altura en el istmo y golfo de Tehuantepec; de 50 a 60 km/h con rachas de 70 a 90 km/h en Tamaulipas y Veracruz.</description>
+            <headline>FRENTE FRÍO NÚM. 15 Y LA MASA DE AIRE FRÍO QUE LO ACOMPAÑA GENERAN EVENTO DE NORTE EN EL GOLFO DE MÉXICO, ISTMO Y GOLFO DE TEHUANTEPEC</headline>
+            <description>Evento de “Norte” de 80 a 90 km/h con rachas de 100 a 120 km/h en el istmo y golfo de Tehuantepec, y de 50 a 60 km/h con rachas de 70 a 90 km/h en Veracruz.</description>
             <instruction>Extremar precauciones a la población en general en las zonas de los estados mencionados y atender las recomendaciones emitidas por las autoridades del Sistema Nacional de Protección Civil, en cada entidad.</instruction>
             <web>https://smn.conagua.gob.mx/</web>
             <contact>webmaster.smn@conagua.gob.mx</contact>
             <parameter>
                 <valueName>Elaboró</valueName>
-                <value>Graciela Elizabeth  Ramos García</value>
+                <value>Ismael Marcelo Domínguez</value>
             </parameter>
             <parameter>
                 <valueName>Revisó</valueName>
-                <value>Mónica JIménez</value>
+                <value>Concepción Anahí Aguirre Hernández</value>
             </parameter>
             <parameter>
                 <valueName>layer:Google:Region:0.1</valueName>
@@ -162,9 +162,10 @@
                 <value>NO</value>
             </parameter>
             <area>
-               <areaDesc>CHIS, OAX, TAMPS, VER</areaDesc>
-                <polygon>23.04941,-98.20129 21.57572,-97.98157 20.73043,-97.53662 20.26735,-97.15759 18.50045,-95.87769 18.32846,-95.43274 17.96828,-94.60877 17.82715,-94.12537 18.17717,-94.19128 18.18797,-94.24050 18.15061,-94.47180 18.16779,-94.55654 18.20404,-94.60700 18.28713,-94.62310 18.39115,-94.73432 18.49524,-94.80102 18.54812,-94.90276 18.55445,-94.98795 18.57549,-95.04028 18.64018,-95.07987 18.67227,-95.14160 18.71076,-95.36741 18.73108,-95.62896 18.79541,-95.75038 18.83250,-95.86227 18.87812,-95.92003 18.90623,-95.94124 19.00743,-95.96622 19.05614,-96.01708 19.08148,-96.08702 19.14303,-96.10003 19.33089,-96.30038 19.84920,-96.44950 19.95451,-96.55171 20.00521,-96.57433 20.07041,-96.63195 20.61429,-97.14461 20.70033,-97.19432 20.73968,-97.19383 20.83028,-97.22839 21.00728,-97.36084 21.12706,-97.38113 21.23090,-97.42024 21.39650,-97.42676 21.56068,-97.32818 21.77079,-97.56433 21.97134,-97.70729 22.11771,-97.77178 22.55790,-97.88818 22.79032,-97.78895 22.89265,-97.76609 23.06421,-97.76143 23.18550,-97.82227 23.83026,-97.77832 24.52923,-97.67094 24.99073,-97.55859 25.80453,-97.16309 25.84188,-97.42737 23.04941,-98.20129</polygon>
-<polygon>15.97632,-95.43823 15.99971,-95.42413 16.02069,-95.36818 16.04635,-95.37804 16.07852,-95.35465 16.10740,-95.27566 16.12113,-95.28005 16.13334,-95.24749 16.15622,-95.23487 16.15991,-95.19829 16.14565,-95.20253 16.17061,-95.20290 16.16749,-95.15221 16.18865,-95.14234 16.18336,-95.07013 16.21454,-94.83185 16.19513,-94.56474 16.16689,-94.41597 16.10608,-94.22652 15.98564,-93.96004 15.98268,-93.91602 15.94909,-93.84166 16.23701,-93.69690 16.36231,-93.94409 16.52563,-94.12537 16.62040,-94.85046 16.44786,-95.36133 16.09456,-95.43823 15.97632,-95.43823</polygon>
+               <areaDesc>CHIS, OAX, VER</areaDesc>
+                <polygon>18.71054,-95.39858 18.56938,-95.38330 18.29716,-95.07294 18.29963,-94.64199 18.33839,-94.66398 18.39517,-94.73751 18.53858,-94.81657 18.55445,-94.98795 18.57234,-95.03381 18.64191,-95.07953 18.65249,-95.12164 18.67429,-95.13074 18.70974,-95.18898 18.71054,-95.39858</polygon>
+<polygon>15.91923,-95.65143 16.02506,-95.36997 16.04635,-95.37804 16.07852,-95.35465 16.10740,-95.27566 16.12113,-95.28005 16.13334,-95.24749 16.15622,-95.23487 16.15991,-95.19829 16.14565,-95.20253 16.17061,-95.20290 16.16517,-95.16194 16.18865,-95.14234 16.18399,-95.06272 16.21404,-94.86509 16.20991,-94.69976 16.16984,-94.42736 16.06289,-94.10339 15.98531,-93.95881 15.98268,-93.91602 15.94868,-93.84077 15.77111,-93.55957 16.65848,-93.90564 16.66900,-95.20203 15.91923,-95.65143</polygon>
+<polygon>15.94140,-95.57689 15.94140,-95.57689</polygon>
             </area>
             </info>
             </alert>
