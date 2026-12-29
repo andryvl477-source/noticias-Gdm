@@ -1,36 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed generado="1798505827522">
+<feed generado="1798531515098">
 <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>avisossmn-frentefrio-4716</identifier>
+        <identifier>avisossmn-frentefrio-4717</identifier>
         <sender>webmaster.smn@conagua.gob.mx</sender>
-        <sent>2026-12-28T10:00:00-06:00</sent>
+        <sent>2026-12-28T22:00:00-06:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <scope>Public</scope>
-        <code>4716</code>
+        <code>4717</code>
         <info>
             <language>es-MX</language>
             <category>Met</category>
             <event>Aviso de Frente Frío </event>
             <responseType>Execute</responseType>
             <urgency>Future</urgency>
-            <severity>Severe</severity>
+            <severity>Moderate</severity>
             <certainty>Possible</certainty>
-            <effective>2026-12-28T10:00:00-06:00</effective>
-            <expires>2026-12-28T22:00:00-06:00</expires>
+            <effective>2026-12-28T22:00:00-06:00</effective>
+            <expires>2026-12-29T10:00:00-06:00</expires>
             <senderName>Servicio Meteorológico Nacional</senderName>
-            <headline>FRENTE FRÍO NÚM. 15 Y LA MASA DE AIRE FRÍO QUE LO ACOMPAÑA GENERAN EVENTO DE NORTE EN EL GOLFO DE MÉXICO, ISTMO Y GOLFO DE TEHUANTEPEC</headline>
-            <description>Evento de “Norte” de 60 a 70 km/h con rachas de 80 a 100 km/h en el istmo y golfo de Tehuantepec.</description>
+            <headline>SE MANTIENE EVENTO DE “NORTE” EN EL ISTMO Y GOLFO DE TEHUANTEPEC</headline>
+            <description>Evento de "Norte" en el istmo y golfo de Tehuantepec (Oaxaca y Chiapas) de 60 a 70 km/h con rachas de 80 a 100 km/h.</description>
             <instruction>Extremar precauciones a la población en general en las zonas de los estados mencionados y atender las recomendaciones emitidas por las autoridades del Sistema Nacional de Protección Civil, en cada entidad.</instruction>
             <web>https://smn.conagua.gob.mx/</web>
             <contact>webmaster.smn@conagua.gob.mx</contact>
             <parameter>
                 <valueName>Elaboró</valueName>
-                <value>Concepción Anahí  Aguirre  Hernández</value>
+                <value>Boris Isauro  Hernández  Comi</value>
             </parameter>
             <parameter>
                 <valueName>Revisó</valueName>
-                <value>Patricia López</value>
+                <value>Ismael Marcelo</value>
             </parameter>
             <parameter>
                 <valueName>layer:Google:Region:0.1</valueName>
@@ -42,8 +42,7 @@
             </parameter>
             <area>
                <areaDesc>CHIS, OAX</areaDesc>
-                <polygon>16.16103,-95.19445 16.16103,-95.19445</polygon>
-<polygon>16.16358,-95.19395 16.16775,-95.15146 16.18865,-95.14234 16.18399,-95.06272 16.21412,-94.86282 16.18188,-94.48159 16.09678,-94.20237 15.98564,-93.96004 15.97110,-93.88728 15.89960,-93.75402 16.55723,-93.63648 16.84661,-95.05920 16.16358,-95.19395</polygon>
+                <polygon>16.73740,-95.28442 16.14566,-95.20267 16.17061,-95.20290 16.16749,-95.15221 16.18865,-95.14234 16.18399,-95.06272 16.21406,-94.86475 16.18182,-94.48127 16.12327,-94.27328 15.98564,-93.96004 15.97941,-93.90678 15.84381,-93.66849 16.60058,-93.51013 16.80052,-93.50464 16.85835,-94.95483 16.73740,-95.28442</polygon>
             </area>
             </info>
             </alert>
