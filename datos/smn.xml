@@ -1,4 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed generado="1798733756197">
-
+<feed generado="1798756589359">
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>avisossmn-lluvias-528</identifier>
+    <sender>smn.conagua.gob.mx</sender>
+    <sent>2026-12-31T11:00:00-06:00</sent>
+    <status>Actual</status>
+    <msgType>Alert</msgType>
+    <scope>Public</scope>
+    <code>01</code>
+    <info>
+        <language>es-MX</language>
+        <category>Met</category>
+        <event>Aviso de Lluvias</event>
+        <responseType>Execute</responseType>
+        <urgency>Future</urgency>
+        <severity>Moderate</severity>
+        <certainty>Possible</certainty>
+        <effective>2026-12-31T11:00:00-06:00</effective>
+        <expires>2027-01-01T06:00:00-06:00</expires>
+        <senderName>Servicio Meteorológico Nacional</senderName>
+        <headline>Corriente en chorro polar.</headline>
+        <description>A partir de la madrugada del viernes, se prevén lluvias fuertes (25 a 50 mm).</description>
+        <instruction>Extremar precauciones a la población en general en las zonas de los estados mencionados y atender las recomendaciones emitidas por las autoridades del Sistema Nacional de Protección Civil, en cada entidad.</instruction>
+        <web>https://smn.conagua.gob.mx/</web>
+        <contact>webmaster.smn@conagua.gob.mx</contact>
+        <parameter>
+            <valueName>Elaboró</valueName>
+            <value>Araceli  García Cruz</value>
+        </parameter>
+        <parameter>
+            <valueName>Revisó</valueName>
+            <value>Aram Nava</value>
+        </parameter>
+        <parameter>
+            <valueName>layer:Google:Region:0.1</valueName>
+            <value>Golfo de México, Pacifico Sur, Mesa de Norte</value>
+        </parameter>
+        <area>
+            <areaDesc>BC</areaDesc>
+            <polygon>32.48538,-117.12451 32.26868,-117.01868 32.26231,-116.92749 32.12897,-116.88753 32.04054,-116.88599 31.97946,-116.81791 31.97102,-116.76890 31.93189,-116.75715 31.84796,-116.59790 31.87129,-116.13098 32.21280,-116.29028 32.60424,-116.28481 32.53617,-117.10473 32.48538,-117.12451</polygon>
+        </area>
+    </info>
+</alert>
 </feed>
