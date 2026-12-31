@@ -1,11 +1,191 @@
 {
- "generado": 1798658611326,
+ "generado": 1798678717412,
  "noticias": [
+  {
+   "titulo": "Protección Civil alerta por clima en Año Nuevo: pronóstico y estados afectados - MVS Noticias",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRDFVQ3lORERDRXJTOV9lOUlpWFBfVEVmLTEzSm1wNEZXeU9zY2J0OGl4T0NRd0VTalJjVUZUYmR2aFdsZ0Fwb2w4RHVQUzdQLUNWcDRlRzNJZjhGYWxUSmFnbjd3MFlkOEJjMEU1eHI5MTJ4S1hJYVI3Z0Z0b1lDZjZUbVhMcThtRXdQV2ROZFgtQ0dpYlVJckZBbDNGNkxIZEdNNVlzbVUwX05nN29tWlk5WkxBZTdGeFhBN1dTRzQ?oc=5",
+   "fuente": "MVS Noticias",
+   "fecha": 1798676639000
+  },
+  {
+   "titulo": "Frente Frío y tormenta invernal marcan el clima de Año Nuevo - El Informador",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTHBRVVhuY0tZNUlwYmt0NF90N2ExSTd4aDJ5LURNTHAwa3RYT2NWdEdhWlg2ZkdhRWtFUDB5Vjd1YXdmbHpKeXl6WnVMNWRuVVZoWTVDbFBkejRjYUJXemJsS0p1a1ZibnQ5M2QxcGxWaExzemtWaG1kOUpya004V0dXd1N5eDB3MzgwbXFvT1NsSXNCZ19vZ0RIaTYxbXduckRCNEVkYTcwQkVKeFoxOW930gG3AUFVX3lxTE4xY3ctd2JCU0ZpTlg4cEQtTGpERmNtOHM2bmU5LVZVcGlhMnVudk1xSFBUa180TVdGRjc4ZzNMcERxZURnS1ZzYzdSWXFDX01SY2VMc2Z2bWdfR01Gd1ZGaTF4MTRvUHktdFBIUWs3ekdxNmVVSlFKa24xNWIteWN4NG5mZDQxdU9RS1laLUEwdHl2b3dBNmZpbWt0WTd3UWkzSGZoSmZKMHphMmRMa3ZKNXB4b3NFSQ?oc=5",
+   "fuente": "El Informador",
+   "fecha": 1798675070000
+  },
+  {
+   "titulo": "¿Nieve en Año Nuevo? Sheinbaum advierte por la tercera tormenta invernal - Vox Populi",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc1VLeklIMUoxMDR2VkxyNTZzMkliNTdKc1NIenZSRWJaUEJLNGVKMjNnNkhDd0NEUWRwMERpWmJuNTZhdHNhOW5xMDYxR0VTZmExd2plSDBZbVMwWUxNdWtoVHpuRGpkcWpETmNub1JfaDA4dkZEWXE3Z0RWSHktMXdUblVXcDdKTThDX2tyMzZMSkxWekozaWxER1hZeXZfZkFuYw?oc=5",
+   "fuente": "Vox Populi",
+   "fecha": 1798674211000
+  },
+  {
+   "titulo": "Protección Civil alerta por frío, lluvias intensas y fuertes vientos para recibir el Año Nuevo 2027 - Reto Diario",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPT2lyUFVNanZORTduWVdPLTFFN1d5SkNpOHVkSlVXZzQ5VG0yY0lESUlIZ2VLWHFPN3lHLTZpam50WHE4YmJvNjNwOUhmN0tVTlVJanZfc2tHLVBDbE9wWWZNdTlLVHpSZ2dCbU5pTzZkWWUwLXFyZEpnNnJDdkZrN3hwdkdsN190MFUtTWVIYzRfZzl3Qy1IT29HbUJNZDNuT25RZnlCYVBGbnhvOGk3cmtlNTRaLXJXNnotRE1PTjEtU0JkSXBOUElGZExxQ0pXRFZ2cWh1OFhIUQ?oc=5",
+   "fuente": "Reto Diario",
+   "fecha": 1798673958000
+  },
+  {
+   "titulo": "Lluvias alcanzarán norte de BCS este viernes, advierte la CNPC - Tribuna de México",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vczhoWUtPYWZ3NU1PZ1JyWFpvdkQwMUtIQ05ZUHlRNlY4d2RUMDJGRmhHaG4zMmo2WmhtYkpsbEhIOTJ2MmtPV1dMUHBfVlNxZzZTWElKMlFNT2I3RmJ0d0pzbkl5WnVZUjNfYmwzNGlYa0E?oc=5",
+   "fuente": "Tribuna de México",
+   "fecha": 1798673514000
+  },
+  {
+   "titulo": "Frente Frío 16 y tercera tormenta invernal marcan el clima de Año Nuevo en México - El Universal",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMmNzcGhNcnp4cXFVLTRYTVFjMDJreVJZWmtNRXlKT1VnV2pQc3lGUVZTWUlfQzNEUXlmUDVNSWlVbi0tX1FBTy05eUxodDNETERqNHB4QlFGVFB4LUNMVlpFMFVsektzWFR2S2h1d3FObzZKclBweHZpNUdTY3FpR1hsRmk0blpJQ0tKX2dieGR5Qkg2SldTYkNodzlSR01jQVpQWmlhdURreHAwU0w3SmJpZm5UU0g0Wmt3bEM1blRGZTdQSDFSS09lMFpSOHFjVFlDRnJhNWxnOEdvVTlIa3lnb0p2czhHV2fSAf4BQVVfeXFMTXE3RGw4enpBeXp4MDFqdEJaUS1ZM0duVWpDdTNOck9RWXJWZC1lWXNsN0Y0c0thdlFkRE50aW1pRnQ1Ry1qRGdYeUZhVlZuQUtNS2NSd1JQdHF4aVhnU1dsVjdSdV80dGktWXF6RmNzWHM5b3Qxb2g1cUR4Y21rOF9fTzg0XzVwdmJPX1lPeDgwLTVhd0gydHJLdERjMDlWMENyWDVSWllIZTc1NzdTOTFEY2lfemZOOWliQlc2dUM0Q3VuQW1FNE80ekR0TU5HRzhrWGhtc2NyQTd2UHlMYmhrYVJRZ09lSmE3bHVtOTBqdU1LdFc1WUpFYU9HQ3c?oc=5",
+   "fuente": "El Universal",
+   "fecha": 1798672854000
+  },
+  {
+   "titulo": "Prevén temperaturas de hasta -10 grados y lluvias por frente frío 16 - Acento 21",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTGFEUVVkMnp6MHNhTGdoSDczTFRJTDRSa3JwdjZ6LVg0THhSNmQtT1haTFZJc0F4ZzJDQjRCT2NvSGJrMk1sZGtxVWh3bDNlM1Rwb1lKYjBTYUcwU0p1aThNSkRBU2VueTc0MXNPTjllRy1PUGc3eWo0VmNMSmllSDRHTl9Ka2txSXNtaXRB?oc=5",
+   "fuente": "Acento 21",
+   "fecha": 1798672401000
+  },
+  {
+   "titulo": "Iniciará el año con lluvias, vientos y heladas ¿afectará en Guanajuato? - Periódico Correo",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWmQ3c0VqMWJFMXJNZXNqOGNuUzlpd3FPZUM5VXpRXzNmYkFZeFVaT0poS3Q4NHZZVVdjMTZJMGlQTHlXbDZEZGpxeTN0RzlkMlppUHJQbC1Rb2tfM1A2NXR5c1h2a1ZyV1ZVVGFwVmdlOWhDQnlZMy0yamFSUUtUSDJKSmljSEg3TDZtTmFSTmdCMGVORDZOajJ2UGx0d2JPbDNCa2tCd2drcjcwWlFfUUNJYm5UX0Z3cWVLc1BaQkJ3NmhHWUR2ZXZNU3dsbWEtX1HSAdcBQVVfeXFMT1ZLcGY4WUt6dnJSN3psYzE5STJOZVFzWElDbVFkUXUxa1o5ekdfUGw0T0llU3lCOUQyeTN0YzBWRnB0clRUdE9EVUtFZU9mYUlhUE1SMDhPZnR2OFA5YlJBcjJ2ZGpDbzJSM0Y3RXV2M29KSXNPcVd3VXRPOUo2cXo1Rno2elB3V05va0s0T2c4R0hEYk9mOHllUDVEY1pLZ2tQLUZScXFJSGxOWnlkX2g3Qkd3REZwbGsxTEh0QnBSZGU1Qy04Q2ZqbG11bTQwYl92UWFoVmc?oc=5",
+   "fuente": "Periódico Correo",
+   "fecha": 1798671581000
+  },
+  {
+   "titulo": "Prevén lluvias en Tabasco durante las celebraciones de Año Nuevo; Protección Civil emite recomendaciones - Ahora Tabasco Noticias",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOU1BfaTdiQkZiVlFWOWJNdncxUE5xRXBCR1dvNHd1TmtWcjFLTDB3NDg3SlBoQ2o0eGQtYzFuU0RLbk91dHJJOGZGd3pLQkpSUnU0aXNnQTFzdFJ5LUFDUEZvaXBtZDBHMjQtLUVLYmdTbF8xeEdrRnBvZjdUb2RnV3E4N2NjbEh2MlprbENrWWlVOTYyTDFySVYxNm44bENNMkJ6bkNFak1DczB2ZDY5RmZNdDlsZmZEVlBWd3k2UHFoQlM5cm1iaQ?oc=5",
+   "fuente": "Ahora Tabasco Noticias",
+   "fecha": 1798671217000
+  },
+  {
+   "titulo": "Advierten clima severo en Oaxaca para Año Nuevo - El Universal Oaxaca",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVlJZNVpNbE5HX0ZSSkROWDRZTU9SdkNjSlhzYmphbFB1S3RGM285UXUtV3kyT3hoQ3gxZzlOdzRrYlFlNG9zaEtpRVJyTXZWbkktaXBGalV3ZWJvZW54bXdxbzJkcWRCVWJXNXdlNU5mUXlOOVh0MllTaE0zX2IyRkkzSTY2aXdZLVFQQUhGQ3B0Wk12T3M2QVFyZDVMcDJ6OW1Jcm9mOEFWWkF6VkhjVUpiLVE4Nm16akpVVXRrdHVvSXhSVFhvMlVBVHFKQ1R1enhN0gHnAUFVX3lxTE4zcVhoTFJ4bENDZm5CRjNxR1VXMDAzZXI0eTN2WDNPaENsSVY3T25JV1hVc3c3aUJZaTRLcW1tZ1Y0NHo2eU9QNWpDQjFpbkR6WVFpZkNkSVhtbWlzRTJ1TTUxTWw0X3ZYaWw1dVRVVllSU0U5OHJ1TldQNWhFZWhOd3dDbGQtV19XZ1hhdl9HNGVsNkdmY2dQekFtYjJqRkFrOHJwV05vUHluWDlKZlRtSmhqMU45QW9GZWctZDVRSU1OX2MxVzk5eTZNRWVzdXRyRmE2by1tQlJWTjluMDN6V3hoa05wdw?oc=5",
+   "fuente": "El Universal Oaxaca",
+   "fecha": 1798670220000
+  },
+  {
+   "titulo": "Alertan por bajas temperaturas en gran parte del país para Año Nuevo - ABC Noticias",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTDloZ19EcjJVMV9sQzh2ZWFEYzNfcWdQYzQyVVZTM0kwNC1BbEd0VUY1QlJfenNtaEZoRjdpaTNvUzZ4S1FiWnJtODctT0YyX1ZvOUVwMU1zRWRtUFFtaDN4bkxzS0prMmR0SlUtV2ZCOW1hQmNYaVptUXZTQmowbWtCQ1p3RzBQMjVpSjFjQU1MX2xhTzFGb253MkdoZWw2ejdPS3pJUDd4SnZoOGE0S2lZT1VfT1F1amI3aElpSnk?oc=5",
+   "fuente": "ABC Noticias",
+   "fecha": 1798669803000
+  },
+  {
+   "titulo": "Prevé CNPC un Fin de Año frío en diferentes partes del País - Plaza de Armas | Querétaro",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRUxrSHJYcFBoMl9YX3dWWldjcTY5UGRVQzJscDZMY3VRYjNlcTEtcGd6RXF2UUFZd3A4T0lrU0hfYTR5MUJtSV9PU0d0SGhYUThSOWtDS3V0NG5waHYxZlZEWGt2c3pKbXJDN1F6YnQ0bDNCbTRzV0V5ZzR3ZWFwaHZqRnFjd2RSWXQ2Q2pEcWtmdw?oc=5",
+   "fuente": "Plaza de Armas | Querétaro",
+   "fecha": 1798668795000
+  },
+  {
+   "titulo": "CDMX despliega operativo contra la pirotecnia en Mercado de Jamaica tras explosión de auto en la GAM - La Silla Rota",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONVhJbFhTbVRtTURHTjBjYTdnWWJnUkQzUTRyWHBvM3VMcmtMS3ZKbHdFNFlSbTd1eXp3Sll0LTNNMl92S053Zi1DYm5LeDVJM3d6TklreEl1cWtPWTRXYlRWRXluUmpubTViN1BFQTVaWUMzb053WmxIYzhoVEtYMHNlYThpNEZxcHZ4Q1UyMVZHM1FZaGFGMWtEX3d0cmdYUm5wbm1PZ1NobUluZXVBczV2dzJZSkpEZmRxYURMM0hzeHdkMXc?oc=5",
+   "fuente": "La Silla Rota",
+   "fecha": 1798668501000
+  },
+  {
+   "titulo": "Sheinbaum advierte por efectos del frente frío 16 y tercera tormenta invernal - MVS Noticias",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdV9iTWlwSkN2bHZndmF3OGlIdjV1SkFZdk92X1JJdGozak85bllqMjVvMV9tWllXeFZnMVlCeEUxYUR6U3ZVM0VDY3gzMDZfOTNsMlZ1OFdmSUJoSlJGSXNpY3U5alpwRjlTVDk1Y0RzRjNDS3IzWnhIdFNuci1yMVV1cm43TEc1U1pRNzVaQ0Q0MnVCRUYzRzRITzRzc0pIMDJzekpwOHluT0I2dXFsRVluYUVMMVVOdzJVX0w4MA?oc=5",
+   "fuente": "MVS Noticias",
+   "fecha": 1798668100000
+  },
+  {
+   "titulo": "Prevén Fin de Año frío en norte, centro y oriente del País - Reforma",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVjNZeExMc3VweVlsekF5RFl0eFBrVGtndkpiMFJ0UHpDa0dDMlFDRERQMVFkbzI3ZTRCLXZ6Vnk5TE5XaDExek13Q1ZxR2VHMWtrb0xRbDhxelhUcmR0eGRrU0N3S2J0YWd0TXJWQ0YzVFUzUGJZSXR5YlF1dkJjdXdlM29nRkYtWklZaGd3dVFlVWFsU2JQUUlvTzg0dw?oc=5",
+   "fuente": "Reforma",
+   "fecha": 1798667999000
+  },
+  {
+   "titulo": "Sheinbaum alerta por frío, lluvias y posible nieve en Baja California y Sonora para Año Nuevo - Nación321",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMXRNOFpTRE9WUmR5VmdDOXZkZm1IWFVXaV9uZVhIQklaVHJhQW5iSHlGb3BFd0ttMkdsYVRqWGlkRXhsZ2xMb0FibUNVU2EwYWQ0X2draTJmODhwdkJ2UmRURkpnOXp5TDBpbmF5bVNySXVmRmd2ckhVZVRDZXJWTkpHNXdadFZUaXowTGFSWEdJQUdzVzVGNXpOejdZeGtzeXgwMmUtMzR5bHJkUDBTMlF5bG5wdTlIWjM4bGw0U0pwOXIyT3RGUDdmX0JNbWNlRm8tVDlR?oc=5",
+   "fuente": "Nación321",
+   "fecha": 1798666838000
+  },
+  {
+   "titulo": "ALERTA CNPC POR LLUVIAS FUERTES EN BAJA CALIFORNIA, BAJA CALIFORNIA SUR Y SONORA - Gob MX",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3JkdWY5N1dGNTNIXzdaaVlOOUI3RHhLbExsUEJ3S0tNTWRRNERLbk10RWNISGdvNzNMX3k4UkFfNEJ5X3ZiSGJiRGpUbWVTeHM2dmMyaFh4ZkF2ZEg4bm1IT0NpenNhb0Ria2pJUEgxZHFDNFBQT3pJeTM4U2tOTnF6NWlKdXUzVjV4VkU5d2l4ZnB1ZVlvMmVhQ2tFY2JKUVhwM0ZOaTU4ZVJ5Y1F3?oc=5",
+   "fuente": "Gob MX",
+   "fecha": 1798666776000
+  },
+  {
+   "titulo": "CDMX realizó operativo en el Mercado de Jamaica contra pirotecnia tras cuatro muertes en Gustavo A. Madero - Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNXzNsRFVxMWgzSFJ4NnloZ3JjcjFZdVQ1SXRPLUk1Sk1FZmw1ejNKYkhCbl9MVzNNSE1FaE9tNzJhdzhSeGxGQ3ZWZW9fbHV6emdKRjJGekF0OUgzbkZGNTRqTVltVlVmX1U3VkRORk5WVndBSHo2MzlvR0VLb1NZUXZLQTZSbTRPeUhGSmNOXzR1cTR1eGllRlhXNHZiN1lHQjU1QXFyal9Vc2lhaXhBSmpSSUhHNERkM3pubDNnMEJnNlJlUHJBbkdEUnNwV2p3dDY4bllYbDV0SDFfalBfOGNn0gH8AUFVX3lxTE1NMDFCeGVreFZLUFAxT0VmT3dTaWRSaWRES3I4U1BwalQwc2ZCX3A4dWhnOVlVNHZfZHZhMXpWa1pPb2dzVVZYRjhjS3l0REJnVTExN1VjMURYbWFfeXpLcEdldnVlaThoclQ4Q0d2aWN1SnVLUkxZemxfWGtCRkxwd0NtanpTSXd3X3FZU1ctRVk1dS1RaTRpYW9DS1VvLXVxQnJCMnIyYllpQU5aX1dYVjVOT0VHWG5lQUpJZDVydmVNbFl5dFV0T2pGd2xhXzk1cVVMSnhEZkhQbFN0SnZ1cmR4ZkxiX3ljQTEzSzdKX0lkTW9kVWxoVFdHTQ?oc=5",
+   "fuente": "Infobae",
+   "fecha": 1798666680000
+  },
+  {
+   "titulo": "Popocatépetl registra siete exhalaciones y mantiene emisión de gases hacia el noreste - Reto Diario",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUHhjb0dBaWhGMjY3RTJZaFJMbnFnVHJwampOekdIWDFyYm83ZFBWalRVcFZoSkpraS1PY2N0NEQ2WEpRRHoxMm9SWFVQNXFpaUs3SDZVNENBMjRDSUc3NURzU0RIamt3TnhHXzFXbUZPbmNzZEllc2dFUURMNTBtc2ZOWmswUkNzOUpsT015RzlKTnpacEZ6QThkd1hGRW5oQ0M4TEJKYmtEWEZ4dlVUY2JkR2lqX0I4YTRGRXhxNjhmUE5ZOVg3Zg?oc=5",
+   "fuente": "Reto Diario",
+   "fecha": 1798666524000
+  },
+  {
+   "titulo": "Alerta CNPC por frío, lluvias y hasta nevadas en Año Nuevo - Pulso Diario San Luis",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWTdTLUhFZXVqbXNtdHh1TFY4c25kRzJUbzV4c1NPUXhuYUt6bnFtSFNiV3VDam1FRUNuMWNaWWNwYUozNko3ZER1WkxHTE5RVXVvcUV3Rk1QdURTYWNrVzdDdTlVU3FoTUtkU3RrcWlYbGFKMFo3LU15Sy1MbDQ4eUlQQkZ4bld6andlaUdkcVdYZkJLcE1kMXNsTWUxdDR4elJESG0tNUMtNzJIZ1R4N3VIN1hUS3PSAbwBQVVfeXFMUGtyNDlZNHRFVzN5b0RrSTJhSlpfcGNpYUEwTVI1MzUwbDZYa25TaUtSOE5PbG0wN1p5TmZvaXZKV25aZk9ZSmNBekduZEpfaFN2MTlsWGZjNTRKS2dZU0hRWk9CX1hkbWRpODYyMEtkUjV1eW04WnM3a1JDcWRZQVMyeDdIaUVXUHVxcXUwcjRxbjNPdDlmb1IzbFRWZkdWdkVwaUwzeExZTGVkcUE1aEgzcDdSR1VmYlREcl8?oc=5",
+   "fuente": "Pulso Diario San Luis",
+   "fecha": 1798666500000
+  },
+  {
+   "titulo": "Puebla recibirá 2027 con temperaturas de hasta -5 grados y posibles heladas - Reto Diario",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQjRIdmp1WDN0RGxPZkVjaGFMbkoxTEVzQXhMOENzdFNEMEV2WS0xRUZNRi1FNGtjZnZxVnM1cE0wTjFLcUlLUGlaSFE5cnhYeXVrd0FlWEJRSWhiMGZJc2swV0VGTW5MWndNbTdpSkJFWEVMTG9Wc1NKamt1Z3BBVHRaRTh2ZEw2NHA0VkZubk1IQ0tzS1M0c3NKU3ZzTlZLOS16OWlRV1JUbEh4SjcwQm5QUXVsczR6X3c?oc=5",
+   "fuente": "Reto Diario",
+   "fecha": 1798666349000
+  },
+  {
+   "titulo": "Sismo hoy en Guerrero: registran movimiento de magnitud 4.7 en Zumpango del Río - SéUnoNoticias",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUERheExRYnRhZ2YzMkMtalFwVGRIOW9CRUhZTVNCUlhJZHo4cmwtNFFXZE9CeFNzRXpTMlhGYVNXTGxGcmw4UW1OZHNkazBKWnd1RFp4bV9aeFdRZXBPNkJ2UU05aGxqLTdqczlOZjJyMlhYQ0w3WVVOYWpKa2V1M3lGU3FjbUw5ano3cGdwTkFSOXVYaXdxUmxDbFVrVkh6dHlMUXBRZFVTczlIY2VTRHV0dVIxZw?oc=5",
+   "fuente": "SéUnoNoticias",
+   "fecha": 1798666115000
+  },
+  {
+   "titulo": "Protección Civil en Playa del Carmen capacita a más de 10 mil - El Momento Quintana Roo |",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNkExSklGN1c5LWhnLWlaLVRpYkNrbG14M3V5Q2tGMmtHRW5LZl9Ic1RkbXVpYV9aZ0hITGl3cUxiNk5FWWRna3JsNDNEQW5iQmY5MEtvSW5Gd1c1UVZuZjJHUkNYbmFPaDhmZ1VTdTdlYmR1WWlnazc0Q1VPcFl5bXFfSHFkLUtNOXdjcHR5Z1Q?oc=5",
+   "fuente": "El Momento Quintana Roo |",
+   "fecha": 1798663964000
+  },
+  {
+   "titulo": "Captan actividad en cráter del volcán Popocatépetl sorprendió a la comunidad tras su exhalación con emisión de ceniza durante la mañana de este 30 de diciembre\n\nSu actividad se encuentra monitoreada y clasificada en el Semáforo de Alerta Volcánica Amarillo Fase 2 \n\n📹Diegoxx_YT vía X \n\nAquí los detalles: https://mile.io/4lDyVTM - Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRmlocllOakw1V0lJbFRQem56MDZhbHpsVXBMUU9DOWxZeV9EbzUtLXExcXZSNm1QR3dUVWRtZVItTFJobldvSjNzbnNUc19YYkNaUTJaTEhqY1FmQ3pWaDZmOHZuT25PQVlZbkVoOWMtYmdad2VPd2c1Ym9SRkR5VDFZVDBIa2U1TTJHQk0zRnNsYm4wakgzV2tBQ0tSeXRFbkhkWDhGNHJoNEF4aFV1NFQ2T19qdXJ4VFI0ZF9qNWZMYTFzMEVWT0VQTTRyVldvY29mSWhDeDFOcVRHdlFZdEMxZ1RxaXRVazBndmNsREwzQ1U1SVE?oc=5",
+   "fuente": "Facebook",
+   "fecha": 1798663701000
+  },
+  {
+   "titulo": "Prevención que habla tu lengua: protección civil para comunidades indígenas - Gob MX",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWV8yTldOa2xwVDlTcWxkUW4zbjJVVXU2M0xySU1kWW1WazU4R1V2c093cW5IajdnTzIwVEc0a29kTUYyc0NfWEFzakVUMFFoU3ZfR2hXZTVfeEwxZ0NqWWRHZFREMURJMTBRZFhhblozSGVnalJqNDdpWmVwUnBESW1QOVNNMnZTdEo5VlVPTlN1V0FvRDF4RUZwSDZBMm5vaHlTMXA5YnljcHh3blpaR2FR?oc=5",
+   "fuente": "Gob MX",
+   "fecha": 1798663050000
+  },
+  {
+   "titulo": "Clima de Año Nuevo 2027: CDMX tendrá frío de hasta 0 grados - Capital CDMX",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WSzh6dzAtUVpfd1g5RVNOc2V2RVE5RmpKc2cyUkotMElKWDgyc20wbTBPMldwNVN6WjFQdTJYakJvaXJEakxmVXNCZUllVnByRnB2S1FZVm5oOGpNaG00aWdGT2tJYlRsdjBQd05GMUM?oc=5",
+   "fuente": "Capital CDMX",
+   "fecha": 1798661110000
+  },
+  {
+   "titulo": "Popocatépetl permanece en Amarillo Fase 2 este 30 de diciembre - tribunanoticias.mx",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTy1VZm16QVowNVNzVUlMd1RoWHpSX2llSVJqLUxoUmNUX3lTVzBBY0RId0tQLVB0LTBpN2hySFY0emZvT0Y5SWVvQlc5N1o4d3BxUTRYRVV4UGpsTDljSTlBUHUwblpDSmcwSWJKY2thZWhCbHJVWlMzdElMcVRTQmZ0a2l0eTJvNjFIbnBjTUI2V0NL?oc=5",
+   "fuente": "tribunanoticias.mx",
+   "fecha": 1798660437000
+  },
+  {
+   "titulo": "Prevén frío y lluvias en Sinaloa durante el cierre de año; nuevo frente frío llegará al noroeste - Ríodoce",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcW10RVJfY3NWNVBKNDBVNTR1VWJ5dEFvd2dSeHEzNDBHbUtRNzlhMmZOVU5GbFJOV3hWbzFIcS0zRWxEOHhnWGNwaEtwTDUxNS13dzYzN2VnLW1EaFM2ZGhWWnZOdG5ISlZMajhySi1GU3VqRS1zU1ktM3RiRnExRktpOFRIcVdFME5nZk9pRVlYRTB6UWZQRVFxQ2FvQU1Hcng3aTloU2VDdmdQeGhYSW11Qm5LSU4ySmxlanhMajJuZWMy?oc=5",
+   "fuente": "Ríodoce",
+   "fecha": 1798660358000
+  },
+  {
+   "titulo": "Hidalgo recibirá 2027 con temperaturas de hasta -5 grados y posibles heladas - La Jornada Hidalgo",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaTN6OUFpbmlGZ2wtRVVCbi1LVVZfUnhUdW1nZzNPOWtvMnFnSmdrYmNnOVNVLXZsejdYTDVTdW1KSU4yVFIwOTlnMmRtT3BBQWZxdGdXNVB5aUJKUUoyN09YSVktZVQxRXkwZW1lRHVpRVNNR1l3ZkplZXEzdm9lRjlTclU3Y0YtcHUxWERXREZ1RUFDa3lvcUhzaVJ3MFlmRzFVZzNjVTY?oc=5",
+   "fuente": "La Jornada Hidalgo",
+   "fecha": 1798659228000
+  },
   {
    "titulo": "México recibirá 2027 con temperaturas bajo cero y lluvias en estos estados - Reporte Indigo",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPblpqMGZtY2xfRFlHd0tWdWo0dDdYek9PS2JWQnlyUFpRRjJSOGN2TzIxWHBsYnRRT0Z4dkhtZ3J0aDJ5Qm1VZUp3TEJCNGNBUUVhN1ZlR1pXMVpIM1JoNUhhRkJJcjctSWxyQ3VHWTJ4dENjbzFDWVFlb3V2VDBsUWVoOFN3dnhGa2lGY2R5d0oyUXFncTY2aGU1RjhZR0FqWXJQU29ON1M0Xzh5UG9ZbWdpNV9sS3A2d0Z0cGliUmt1b1hxVVA0N0ZuWHo?oc=5",
    "fuente": "Reporte Indigo",
    "fecha": 1798656830000
+  },
+  {
+   "titulo": "VIDEO DE IMPACTO: En sobrevuelo del cráter del Volcán Popocatépetl captan LAGO de lava ¿Hay RIESGO? - Azteca Puebla",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcWlxTUplM2hmdndsb01od0VqWkVUcktnWTg3aUtNSFVxQUtZQ0l6WWR2bmtoUHQ0NUxqNnprX0djY3BWdzZNR0RLejRPUHBKdnJsN2t0LVg4bXd2dnRZNDNVRWhLYV81NzNOaHJyR0lVaUFuaUNYcWhrZGhXTk1MYUVrSk5JNGdCSzItejhiNno4eGYtOUx4czFSMk9TSHNyQ3pKWnR4LWtwUFBKSXQ2YjVScUxBajhKVTR6TURzT1BPdw?oc=5",
+   "fuente": "Azteca Puebla",
+   "fecha": 1798654945000
   },
   {
    "titulo": "Video: Accidentes con pirotecnia enlutan a México en 2026; estos fueron los más graves - UnoTV",
@@ -47,7 +227,19 @@
    "titulo": "Protección Civil alerta: un frente frío llegará con el Año Nuevo 2027 - sdpnoticias",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR1lONzN6M2x4c1ZHcThtT21fU1VtUDhWODlaUkNhSGNaZFo5SmZDRko3cDVpNS1Xdm5WaGlrZFNTanNvM09FNlFrbVBJRHBKS205SENQQjlaczF0cTkyRkhSXzBOeWFOM0FxR2RmbkJPWnk0QnAxN2J6U3M4MW92NzhxSGxFNDJvdWhCeHJzMzNzQkNVeHd6R3BGak9JbkFydFQ3NVBwNA?oc=5",
    "fuente": "sdpnoticias",
-   "fecha": 1798651738000
+   "fecha": 1798651684000
+  },
+  {
+   "titulo": "Atacan a balazos a personal de Protección Civil en San José La Portilla, Tecamachalco - Urbano Puebla",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbzZEaXNuZ1A0OGVwdVdGbUFtYTJZVTN1M0JwSVlnVU1DdFpHdm5JM3puSXUwaThQMjVZdkRpRVBxR1Q0Mm5OUXo5dnR2eWRzc1NHc2loOFlJY3V6bkNTS2lIZzJJTi1LMERJRUVBcnFwdUVPX0ZERkt5VFdKTGpFaG9NbmIxYjJFWUx4TkVnN1U4aE1vVkF4TXRfdEd6MFkyUUtpb0VhQlRnSld3TDZKeVFHLVdDY0ppLXNqOEowZWJrUjNfVHc?oc=5",
+   "fuente": "Urbano Puebla",
+   "fecha": 1798651133000
+  },
+  {
+   "titulo": "Pide Protección Civil evitar quemas de basura y mantener limpios los terrenos baldíos - eltiempomx.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHFtcXZMODQ4cVg4d3VVLTRoTThPLWFrXzRNY0tydTlfQm5qOHEwZlVzRkRfWFJFNjRIQVZMREVoTDdtTWEzWU0wdFE3OE5Pc0JsblVGRUZYU1hlVWc3cXpUZlFxdk56Y0E5QTNmYlVCaHFpMWZWcWQ0NUZ6Zi01bTNWV0F3RFJuWl9zT1pzSk91V0ZSeDFB0gGLAUFVX3lxTE1TR21IbDJHZHRJbGNNV0M5WHlzRTRwdXVqR0RHMmFDcXlRWUluVm0tVXo3bEZKZzlIX0pXREs4bTMxVFU5bjFRSjBaSExKdmJQdTY1Q0hubUlFT3dHY3VfLUpzZ1AtcmExWkxHdjBkZVNpSXNCLWgwdFkweWZLT1g5Y0xySVcxcVpBTXM?oc=5",
+   "fuente": "eltiempomx.com",
+   "fecha": 1798650422000
   },
   {
    "titulo": "Año Nuevo 2027: CNPC emite recomendaciones por lluvias, fuertes vientos y frío extremo en México - Eje Central",
@@ -68,10 +260,22 @@
    "fecha": 1798648684000
   },
   {
+   "titulo": "¡Año Nuevo, frente frío nuevo! México iniciará 2027 con lluvias intensas y posible caída de nieve - MiMorelia.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZW02ODJwdTFFRUFDeHNWcTFSQW9EanJEQzhwdWZKM2RDbmpma2lhWWpBSHZVMEZQaXBJQnhweGR1a19XeFp6LXhpRTYzTTNRcmpacm5PUHYtU2JxUVozMnJINm9NYVNILUZJQkVLa1ZJMnhkSFJEbGxCQ19odnhFMi1FUGcxME9Bc056YzByaF9WUW5Tb0h4X2YtazNEYklzTUdTRFR4SDFRZWNOb251LTNqcTJyNnpYdjBHUFJJdmJJeU3SAcgBQVVfeXFMTzRBT0VkMGxId19KanlpMURKQUM2Y0JzaWtnRVEtUGJkSjBtd3M1Sm9YdHZWeDFTMXNmTm04S2FOdHcyQlYzaGdpcGdBdURrN1U5SmxrcG9IOXZXenZQdjdPN0d3ekRnYW9CX0pVMmZBYzd0ajVOR1dFSzh5by1WNXVVU3NHMXZZeXZKTXFNb2ZNX2NrallJNTFHTEtqZGZyTmhDU2pRWGktX3J5Q3FNRm9WdWlqQkpvcjl1QXNzNVJMT0c3cjEzMUk?oc=5",
+   "fuente": "MiMorelia.com",
+   "fecha": 1798648680000
+  },
+  {
    "titulo": "Protección Civil: Lluvias fuertes y frío extremo marcarán los últimos días de 2026 y el inicio de 2027 - La Jornada",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORjJmTGtUUGpySnZvWm41NEFnUlNndXhlbDlkcERfcmRxcEptUWwxeTB5aEkyeFYxeWdQLWxkYy0xcGlxZzZGd0NEaDRCTVh5cjBNaHlZUklVTEhJaGNhN215dnpIeUpLOHVMb1ROS0tpdnVySTVWdmo4b3FMdmgzaTVhaUE3YlpLMVdrNHZyZEJGcmZEOGYyRmJXLWtfeFZIUnoyd1hubEN4X0pqTk1JR2YzQWxBY0NOdTRnYjNLbjBTRjd3VGJQRW1pVDhpU1BsWDJkNnk0aERyUjk5UURKZ3RPNGdfTEYxbUR5QQ?oc=5",
    "fuente": "La Jornada",
    "fecha": 1798648320000
+  },
+  {
+   "titulo": "Prevén heladas de hasta -5 °C en Edoméx durante Año Nuevo - Apocaliptic",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZkkwUzRTU051VnUyd0dtWTdDc3BRemVKYlczRF9teVNUU2RFd0dBSDl2UGp6NzQ3emxQRUMyMEZTUkdKVk5SSTlSQktzbUdkcnRiS1E2WFM4OVZTNVcxQ19hWFRJVC1BM1lhSHpCVUNOcWhyRTRtdXJieGxFSm5IUVZzZWhuZTJXa09DdnYzaWZCQzJvTTBsNE9RYWZfZ1V5?oc=5",
+   "fuente": "Apocaliptic",
+   "fecha": 1798646598000
   },
   {
    "titulo": "Protección Civil alerta por heladas, lluvias y vientos en inicio de 2027 - Línea Directa Portal",
@@ -84,6 +288,12 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZVNRWkdHbmNtSEJkTFl6cXNWSkZoYUFLWTRDQ1hJMkc3Sl8tbmp5RzBlLTBIUzZZcHlMS2NDdFR5WjRKNEstSWRsdFM2cWNwcEZDOTRkY2FRQ2hlb1Nad3JCVjZpTVMxS3dKdUs5bzNWMGpMZnVkMXZvNVhpUGlIU3lDX0J3d05SeWdzYWJCZVl2dWJjLXJJSDNMZE8wclBxbFNV?oc=5",
    "fuente": "Cinco Radio",
    "fecha": 1798646232000
+  },
+  {
+   "titulo": "Querétaro recibirá 2027 con frío en zonas serranas; prevén mínimas de hasta 0 grados - CódigoQro",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUno0MS1JTjJrcENXMnV3OGdSVXRsOXJuTUIxWUJtVEhpQmwtcS1Hd3N4QV80MkdHUjdHamRtT3hWSGQ1VUl3d19DTGtON1ZIam1fVEZCM0pPVF8xdWxTOENXTHMwUzBQVERiUmV0bUhuLVF1OHpPdzloendRTjV5VVhLSXpMT0JKMkdxNGJhUUVaMEROY1lJbWRMVFhZWFZSSFRwZUN4ZWc3YkNSZm0yU2k5bVc2ZkFudzVxSFh3ZklEQU5J0gHKAUFVX3lxTE8yTFJEVVBfUU8xWmZmWWNlTHVCUlBZcU9MRENHR3N4YWhpalZzVERmamFoY0hUZFBfX0Y5YVdTR3p5d1JKc0QxUVd0QTdzbm1jeWZ0dFEtaDVUY09mYlBMckJrN0VZRGhrOU1MVlpWaTdESnd2ZUVjV0J3SThtT2s4WDhIV2kzRjFSZFVkNHQ1SWcxM2FnTkJqSDJjaU1YTWNaWWg5Y09iMTdGc0hjMWRIUjR4OURtZ0wtSDQ3Ny1XR1FDamkyQWxKOHc?oc=5",
+   "fuente": "CódigoQro",
+   "fecha": 1798645980000
   },
   {
    "titulo": "Protección Civil alerta por lluvias, fuertes vientos y temperaturas gélidas durante el Año Nuevo - ADN Informativo MX",
@@ -150,216 +360,6 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM1ZCVnJ4RXBDanpKeGRzS2dFOVF1X1FBSXozUDZ4Y3BDSWJ2U0xFa1VhWDNEY2QtbmpRNHNGSVJqTk1ZRUQ0RkdqM3pFOHZsS3p1bFNxSjVlTVNzU1dEZUxtdmprWUpacTFhQmJKWXRIYndKSHBqRTQ1cGY1WFJqZVpNZWZrRzU0TG1PWEtSSnhwZHl3RVE3NDRyYlVVSzdITTA2T0tTUEFiZkpfZzNCYzUtNVppYzJZUUtlYnJB?oc=5",
    "fuente": "Noticieros Cadena RASA",
    "fecha": 1798599909000
-  },
-  {
-   "titulo": "El techo de una iglesia colapsa en Cosoleacaque, Veracruz; hay al menos 17 heridos - Sin Embargo",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOekhHQjFEVWJGbHJ2TUpNdkJsXzlqby1wMml0ZjF6ZmMySFN0ZDZtc1V6LUdaVXlDMEhLT2U3ajgzLTNuZk1fWmMtRUwzXzUzTkxMd1JQb3dvbmdCUHJtY3lZZ3V4Nl8zMWZnc1hJb1paMm1mLUp5dHoxV3BocjU0U29udE00Qi1PaE5BYUxYUEVUdUhpMGVWcmdTV2ZDam5CNXZuQjZVWEF3Yk1iS3c3UEpWZFVkQQ?oc=5",
-   "fuente": "Sin Embargo",
-   "fecha": 1798598846000
-  },
-  {
-   "titulo": "Autoridades vigilarán el uso de pirotecnia en CDMX tras explosión en Gustavo A. Madero - Infobae",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLWhsWDZVd0RPYTZRVEZWcTFsX2xzbmdiWlpKUVB2WFR0R3VrZVE4cGFnSEdjT3UwNmpFZzhRbVo3akZZUEttellhN1dPNUlJN3JnM2dwU1ZuU29LcURSNTF0dEdMZkRudEMycUZnTUtPWDFBOTF4Y0VmS1VhOU16YXNlaVBxVk0xZ0d5NS1ITVFidkM4aml4UzNZSFh5eG5ST1VMV3NCbUx0MnlFLWJnZW9LWVUwS0syZTduLUtFRlRPRXFzN2pZ0gHiAUFVX3lxTFBUUHp4bWVmcElnclNOTk5rd3F2YVFoMmxGaVV5UTlTX3M5cUdQRkhoZ21ZcVpQTG9iWXpSbDVXX21fekU5T0c4NHBDbmZqX2Y4UkNNem5Ka0pOVXRMZTFPX0VNS2xqQm11aGREb3BQRW41UjlYNjY4RTNRN0hKendHRExVN3NSZXFERnBBUFpSMkN2OENOT2NZai1sb0VCUWJVeUZnWnBuTW1FSWxFVXJ2R1B6elhNRUFPZ0ZCOXdtQmxWbEx0RnB3YUNQZmxVZkl0Tm9IWjZBQmdKZkVVeFRYS3c?oc=5",
-   "fuente": "Infobae",
-   "fecha": 1798593240000
-  },
-  {
-   "titulo": "¡Abrígate para recibir el 2027! Protección Civil advierte por frío y posibles heladas en CDMX - Publimetro México",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOF8wb2lSMlk5clVhU2pmWEVxVmZGRjdiVGdKUnhGb1dfazBjLU5SS2d6MFVhb3FpaFUzSGVvNm9oa0VPVWN5WER5eDd5QVJiR05XNjNTQnFTVVpjUVh2WmRhVkxXVmp0VW91cnA1cXl0NTNjT0t5Y1Mxd1ktN2NTUTJkb0ZtaU1KaGIwamVhTUdUV3E5N2dyRUYwbVNPZHpMUE5Sd1huaDhvWHBFTDA1NkI1OG1CNmFhSVV1UmZCNjJETEM3U2lYYkp3ZXVYUHNkZEcyaEs5bF9vdw?oc=5",
-   "fuente": "Publimetro México",
-   "fecha": 1798590979000
-  },
-  {
-   "titulo": "Incendio en las inmediaciones del Puente de la Concordia, Iztapalapa; bomberos acuden - MILENIO",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR1l5bHBpS2xaUXIySGM0dXo5RlE0YkhqeldNWjZqeHp3c3V3YnlhR3NfMFVQOTZnclJObmJpYW51aTVOaER4VkVfZVMybjJYVDdSYXc2alp2b2VQOW53VUs3Z1o5Mnd5ZVlpSTNJOUNVUFJHbHhwSDk2MXk5bUtKYkhILVY1N3lxQk93ZldHbEpXWGZkVEpVeXZVOUp4aTBGSzJz0gGjAUFVX3lxTE13cEo3bUx6aER6Y0xucXJWV0NXR2lCdFRiSjBqNEk5QzNPM0k5Y0U5bHZMbC1JVndieWk4RldvMWRHR3NxbkZROFVOSm1Od1FrcVdDd0Faem9NcWxVVE1TZ3VPdjM2WmxWZGU3cEtJeWpURlR0dUlPRUg1WUxJVHRtUXRkdEJKUWZrWGtoeGQ4bmRnU0VldElvVGwtZHplY2tBU1E?oc=5",
-   "fuente": "MILENIO",
-   "fecha": 1798589220000
-  },
-  {
-   "titulo": "Evento Norte provoca cierre de puertos en Veracruz, Tabasco y Quintana Roo - Notigram",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUXBVbVBoYUhvV3J4cWxmTF9ZcXhyRmY4d2Y1bEQwOVV0T056dnFPYm5lem5VcVFCQ3lHRzBZSDFIdkJVUGx2MkFsQl9Ndm9NWmlLMmJTOVNGU3FZVmF2UDBmY0hKcWNIYVRWd3BaelN4YkhLR1lDRTRVNG1NWTYtNFVnYUFZc1hiOHl3cmh0azd2RTYxMktSZHl1WFhnVmo0NmdYbndpY0VPQVhTZG45ZEo5elZjeE5QaUtnRzBOZU1haVVXU1pPQTRGNmw4dw?oc=5",
-   "fuente": "Notigram",
-   "fecha": 1798588812000
-  },
-  {
-   "titulo": "Registra Protección Civil 133 servicios de ambulancia en Piedras Negras - eltiempomx.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLVU3N0FwRWQxR1ZJMnlfaUN4VDVUQzUwcE1FeVRZOU9PQkVSQWVBQ2QwRTFIZWFrTXRtSnZoRFpSVTkxSmNKYXNQUDJYT2lYZTcxR0pyblNOUkthaUFSQUhKM0t2SlNDMW9ITE5kT2hYZ2RBdi1GNFphaTRQdjh5N0hiYWNydWdncjgxdHo1QXhPSDZYMm5sbXJXOGZkb2M20gGUAUFVX3lxTE11dENvSGw0Z3hQRHJDZTlHeWhnNGMwU0dGcF8yU3hramFxaFBnazV6Z05iTVVtbnE0T291Ty0zRDNfaWFDZ05zaVJFYmtvRk1rbU40OXdSNnJxNG1IUVhSR0RuX25YQnR5cWFvanVqaFhld3B3SnUyZmREZmpuaF9CS3N4c0k1YUkwX2JfSTJvQU9iS20?oc=5",
-   "fuente": "eltiempomx.com",
-   "fecha": 1798587692000
-  },
-  {
-   "titulo": "A 22 años del tsunami del océano Índico: de la memoria a la prevención - Gob MX",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnJkVjdCaVRnQ3JzWWtGZWlmYlJaMkZCdVJJdlFCUzNqUHA5TTNPbUN6RTRRS1BEUUw4azBBNWdveGtuc045TFJaSUdvenhXMnE1NjRTeTFkYnZCb2pDaTVxUGJ4eEVyaFI2RW9sTjB5Nm5VaFRsQWhvbHdqU2ZXNVlZTHBFV0I3bkhaU1JCYnJoQjRMb3ByV2d3am1hNDZaaVFTZm12ZFZvbGM?oc=5",
-   "fuente": "Gob MX",
-   "fecha": 1798586111000
-  },
-  {
-   "titulo": "Advierte Protección Civil de Guadalupe sobre riesgos por pirotecnia - El Heraldo de México",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYjBTbGJhNm9GRERhSGxHMC1TWHg3S2hGeGFnejE3VE5TdVR6elBZaVg1UGhZZlZOempnRFNKSEhyMmM4WURyUVY5VENidWtMUW8xUXBnVTRjLTIzVWpXVWdva00wd0J1SFB1RU9XLUNEdllURDdLVF9xZjlTRjhrZFEta3hDV1FFMmRVMldWOHhNZTlCRlVJVG5vQVY5dS1INjZralJNeC1jbDRnRGVCOTlaWTNUbnJkQ1ZnZm1VRkhQYm80U0ctSHVJTQ?oc=5",
-   "fuente": "El Heraldo de México",
-   "fecha": 1798586093000
-  },
-  {
-   "titulo": "Cierre de puertos en el Golfo de México y el Caribe por evento de Norte - Amexi",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HdDJ3VklYdG8tenF4MGJhc1JJWjF3c2FHa09vR0JQWTI5MktmLWVpUXNnWGJBaHZDeUUtWUtNel9KWTFFVmdLNEVCZXRCQzdpam9La3NlWENXakdUSHFBSGZ5ODFzb3FNcDBiWUJUSXBJVG54TjUtNWlDYw?oc=5",
-   "fuente": "Amexi",
-   "fecha": 1798584824000
-  },
-  {
-   "titulo": "Marina ordena cierre del puerto de Coatzacoalcos por fuertes vientos del Norte - Diario del Istmo",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX3pRcWtCdEVlVEltX0hZOW12SC1xbHJ4c0xoRGxMMG4zbEliUFZmMks1elJYNjlBMWZIYXRJRGU2WVNaOVNfdjJvd1pleTAtbnBNeDNmQngtS3dHVTRMdW5DOXFlUmhOdzFoSWgycnh6WU01YjhxUDlfeTdUdlhGN2kwMDRuQlFhUFBwMlNpY0x3Ul80QWEtUEpOZ3oxQ2xCbE1tUWF5QlZGTkt2eWZQSGszc3dCRy1zRnczTEpyN0E3V0h0SG5SWktRem9WUEs4YUo0Wg?oc=5",
-   "fuente": "Diario del Istmo",
-   "fecha": 1798584298000
-  },
-  {
-   "titulo": "Miércoles de andar 'enchamarrado': activan DOBLE ALERTA por frío de 1 grado y heladas en CDMX - Radio Fórmula",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRXU5VURlZHdobDFERnhTbHUxQXlPemhpNktES3VvMU1DenhKdXpyMUM2VTNZbTJvQWtzd1M2UEpJaVlXMHBCNWN4Q0FjYWhIcmZuSDZyZkY3UWM4TEhwVjhmTUNTb3J6eWg3X0Ryb0lIZVBEMzNDUTIyejlGZjZPd09DUzhhMUZlQjJBSEJBUV9uVG1ydGRYaTRWQjRoOFRFM0lKZkJiZkxiR0Vhb2JDUDRINzlGaGJxTlZkd05MNlVTRWtrd3g1WVBTdHlnWkZNcDRIejFNdE40UkY3NGZZ0gHkAUFVX3lxTFBZN1ZVWjFSUDJTb2hkSkVLemVDaUMtRkxaTDdVNDN1RXc5ekxaU0kwOEFPOGN1cjc1Q1JQZzc4OEp1YzItOFRkcWhXZkgzRE1RcTZ3N25NVHhtTVpRSkdHc0t3V0IxcFdlWXZDMDZoSzZWQkZyNERJVG9MRU1BM28zcExLTjM0MmRIYTFlbjdNdzd3VzlzN1JwSzgxTmtfLTdtOEdaRDJlNjRjYmZuN1JrQW43U1lBcW5lRlZhZnF0cXBCNndnN2lZQ0pSUWw5UkxuRkNmdmVCcWdvYXg0NnQxTzRBdA?oc=5",
-   "fuente": "Radio Fórmula",
-   "fecha": 1798582654000
-  },
-  {
-   "titulo": "Puebla y Ciudad de México esperan heladas en zonas altas por Año Nuevo - Acento 21",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1nNWpRdTNnZ2QydDloRjRzeWhmRC1rQkpYRkNUN2pYVU5rVUVlOWlYWFY3RnctODV0ZHgyY0FZdjc0ZWR1akxXTWExd0pKQUpzZlpORTF0TFdXaXFrU042ZlVmMXRzM1BIRGVuM2s2NVdTdFZkMUxWX0IzbGM?oc=5",
-   "fuente": "Acento 21",
-   "fecha": 1798581756000
-  },
-  {
-   "titulo": "¡Recibe 2027 bien abrigado! Alertan por frío de hasta 2 grados en CDMX durante Año Nuevo - UnoTV",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVHVNZkpQS1RNNGRMM3BDRl9rVE5GVGtFUFNSUHBtdm5zMVRnU2s0YjVKNllpQ3pkbGRob3lXRzRVUVBwUnNBYldBNTBWTEZ4Y3VzQW1jTG5mSl9lQmZRM29qMkdSMVlfM2ZJUERsUDZidFF1ZmJQa3VZRlJRTHJmeFRvOEUyb0p1YU94bElVd25PRXZzY0haLXVHRWVWeHYzWTVPeg?oc=5",
-   "fuente": "UnoTV",
-   "fecha": 1798580824000
-  },
-  {
-   "titulo": "Alerta Naranja por frío y heladas en CDMX; prevén temperaturas de 1 grado el miércoles 30 de diciembre - Diario de México",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGZQOC1vSUZwV3BqQXR4ZEZDdWJYa3JsYThFTFVfTGlxcWdvMHQ1WXpVMGR3ZG9kajRSZElSR2VrTUdtWFlSSk5iRzNMelEzOWpRUTB5T2JCNVlyQTU3cnM5TEpTOGZCZjlEZk1zQll5ZkJfR2JrS205QU9KMUFHOGc3M1RzU3d2VnN5S2o3LVQ0aUFKdThPcW5zUVBlLUVIUDdLWC1jdHBMNWVvSHBFalgtVWQtRDN3VmFDei04Z2NUX1dKbERQS2RGQdIB0AFBVV95cUxQOXdyMzBTcDBTVm1Gdl9NbC1JaGRXX0xWTnVxeHFPZldFMWczMHRFa2dPSXQ5UDl4d2tKUTdTbmpEUUNXYWxnWEZQaGVUVDhBN3JFc0xQVE9KWVNzNjhmWEZGc2xwTDlfMi1OMzQxWkpYcDlJS2EtckM2S2JacS1abnBMcjhlUDUxLXYtZ1dlMjRBZThtTVMwLXBBZFA3aTZVaVEtRmZIUDl2ZVV6aWhIT3lRZHREeGZYckJjZnZJMk96QlZVVXlHUjVWZGl0NDha?oc=5",
-   "fuente": "Diario de México",
-   "fecha": 1798580453000
-  },
-  {
-   "titulo": "Cierran puertos de Tabasco por evento de norte en el Golfo de México - Tabasco HOY",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdlJaMEtQR3B3YjN3T2Z5MktDVlEyWHZXQjZEaHdjai1XcHRPUHlOVEtUelJOTzhVRHNOaFNLUl9BRi1MdkE4R0NjNV9pZmd3NHFwODZJdEotYXlrcE10OHk2RzRFUDZkeDNHYmx0RVRET2twWWxOdTdvVzREUDV5bzc1b2JIRjFmLXN6clhMcnBlUlZLdWoyYjhseEg?oc=5",
-   "fuente": "Tabasco HOY",
-   "fecha": 1798579226000
-  },
-  {
-   "titulo": "¿Cómo estará el clima en Tamaulipas durante Año Nuevo? - PostaMx",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObTlPOWNTMzY5VFhzbkRQS3pUVjRvTkdkZnU5WVZTejNTN3ozenV0ZDRPcVVNZDlFaUFDUGUtaGJmY3d5emE4M2lTdHhSd2tQQWRnTDVVUnAwU09NVUNzWlBnMXZPTkhQT1Q3ZHQ1OTBta0xDenRxcHNZUlFpLXVLMlU4RlBiNV9heThXSWZaOWRVTDZadFBNT2w1YU1LdVnSAaQBQVVfeXFMTndrR0FqVkVXUmNiclh6RmR2WmtDamFxdWFTN0h5Tm1OMk1XU2gtejY4eGxjOVpIOGlDOHN3UHFZbW40Q2ltTHdjTzRpemlvMlhvNzhBTUxEeDJ3VC1wNnQ5QkRqYzNzNU1GTUNGWUNiVnFOclNUQ0I5Z1kySWpfUXlmVXVhNFJ0eENsWjBjNFBYZVEyZ0lLU0NrWExIYVJmY2FYZU8?oc=5",
-   "fuente": "PostaMx",
-   "fecha": 1798579140000
-  },
-  {
-   "titulo": "Activan doble alerta por frío en CDMX: ¿Qué alcaldías amanecerán hasta con 1 grado este 30 de diciembre? - El Financiero",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMkdIaFdpSFpDLXdhYml4RlQtU1E0YW1OalREVFRBVFdtdnprWlZUTlRhU1o4TVk2X0prTXIyVmJ3c1lRRlE1bjJfWGNGN2trTmcxT0NUdWl4dVZDekY5eWlBMENjZXVqVElJb0VxSDJPaDBST25yeDJMVTV2N2MtbU5LQ0lwQWhCSFdrVkJKWGp5UFl3SmE0YU1YR2UweGdjdHhWT3hhbENGb0hCRC1aVXR0XzJVRHhDMF9hakVSZnA5b3ZHcl9VcXYtcnVKcEd4SHJfUzdzZC1ldV95SWdoWW91YVA?oc=5",
-   "fuente": "El Financiero",
-   "fecha": 1798579136000
-  },
-  {
-   "titulo": "Durante dos días Protección Civil de Tepeji atendió 24 emergencias - Periódico Síntesis",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONE5IN1Q1SF8tZ1pLRjdZY3NYZEh4Y1g1UldMQnVnNDhROVhFY0lIV1VlVDJ3UjB6a21VaDFrTXZybGdGQlZTaGNWYkswSjJzbEZsdW5QakNOZHVBM3AxRmgwLTNNQlIyTk9tVFpwZUF4ajBpWHIyc1BQSmFVYVFiWGY0czRCQklUbGVkcnFITmppLUpuTzVXQnYyVHc?oc=5",
-   "fuente": "Periódico Síntesis",
-   "fecha": 1798576831000
-  },
-  {
-   "titulo": "El “Norte” provoca cierre de puertos en 3 estados del golfo de México hoy 29 de diciembre - ADN 40",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTGJuS25nNlIzTmRrV0FYTTlsUGU5QlZnTG9memNzLTlWcmEyMjB2NG9MZm9ZbkdVYjBSWWdTeFdaUUdlcUJ3RDB4WGFoN0FDd1pnWTZYUkVyNEtqQ3B2SENpVDAxSy1JeUZLNU82RDNpbWhBUUNZank3bDgydXJEaEl1WktXZElIeHZBWng1MjJ0OWxscGN6LUNRVU1IYVRWM0Z3VTNOa2VaQjY0LTdsLXd1NFdldDM5cXI2OFpoRFJ5SHRNakE?oc=5",
-   "fuente": "ADN 40",
-   "fecha": 1798576448000
-  },
-  {
-   "titulo": "Monitoreo del volcán Popocatépetl, hoy 29 de diciembre de 2026 - Gob MX",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObktMMF9aMzZoSTFicUFOX3pmdjFfdkFCSFNRbnd2REtYS3hpY2pfOWhVVzQtTGFTajB4Tlk0bjVna3JpN0o2NGl1dm1XNFhBbmJiWTFmbkNxaFJaV2p5N0YyVTNfTnRrUERVZVBuaWZqOHlnYzVYUlZUZl9MWEhvRjdvZkl1ZkMycWRiUzN0THJXQUpNSXhnd1BzWTdjdGJE?oc=5",
-   "fuente": "Gob MX",
-   "fecha": 1798575078000
-  },
-  {
-   "titulo": "Protección Civil de Lerdo atiende dos casos por frío y recuerda que refugio es voluntario - El Siglo de Torreón",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNE9EcG9HeDR4eV9kZ3pKLXg2QjhuQ09QamN6OENYTy1rOXR6bjAzbTFaN1ZkdjNtQVNzY0tnVWdXMlZLS1BCS0otM2dSUV9ybWx3TTFLUDB6RnRvLU5PLUVfUTdoZFcybHJwdjVIY0JKcFJpOGtGV2RFTjZNMjRIbzlrQ0xBMEJpeUM5Q2Z3MDVpSmFnWlJITEYzeURxZ1NzcEltUDNENWl2UUI0cFBrcFA2NlFhYkdPZ05BTUhybmlOTHFyaEJrTkFLRHhDVGhXWGN1ajRyaW1SS28?oc=5",
-   "fuente": "El Siglo de Torreón",
-   "fecha": 1798573558000
-  },
-  {
-   "titulo": "Quinta reunión del Consejo Municipal de Protección Civil... - El Mexicano",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMmJ5MG11M0w0RGsyeWtZeUNrM241VlRWQWsxTkZvVmpiR1ZoR1M2QXU0MWliem1sVFRCc2F5Xzl1TTRfTVM4VGFtMGJiMHNFbDhfa2tfejFETV9xZTgtUWVBd2E2NXhmUUx2VHM2anlybGlWMHgyT190V2hwX0dQWG02VDc3VmhxQUF1TXkwSVgzOWRlSjB0UkxfZXdWcnhQaGZvYXhqa2pQckNPZnV2bGNzYWVoTTlheF9Sb0NxX29KNk9zNzU0N3d5dVJVcVZPUDB3UU5TeU9NdERKM1dma0Z1MkUyRFM3NVpkcURRU04wd3NlbEZaY3FtRnN0YkZKSlpF?oc=5",
-   "fuente": "El Mexicano",
-   "fecha": 1798573335000
-  },
-  {
-   "titulo": "Protección Civil enfocará estrategia 2027 en prevención de riesgos y operativos de inspección - Al Diálogo",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00SG1DcHB5b0IxaFU0WVRGNzBJa0hXeFhjUExfR09qVjFXcVJJSTBib2ZiSWhqOU9kR3N6bFdtMHRxcFowSHNIQ2FsOVNUWFhzOGs5c1pKTlViZ0czZlBKbFNrckpWQ3VpU29WUl9lOG5GUnhtcXA1Z1I0NA?oc=5",
-   "fuente": "Al Diálogo",
-   "fecha": 1798572209000
-  },
-  {
-   "titulo": "Protección Civil de Guadalupe pide denunciar la venta ilegal de pirotecnia y evitar su compra - Telediario",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZjVmcU15aTB0WGlLbmFXMGhGUDhpX19fbWR3X0hZNGRqdnE1WDAybkhiSDlGcXpBSG41N0Y3LWxYUEp5c3hZb2c1TE9pV2RfbGJhaHExU01LVEhCQm9iWEpYMzJwY192TkZGaE1WeXAtM1lKazBZa3g4cnRfR3d4emNFRHEtNDZoNElqalpEdnRFZTVxRzhLeWQtdEtLazVYV2fSAaIBQVVfeXFMT0Z6RjlzSU55TUN0cmoyRXFISThuTV8yQnpNZVZaT0JlUVZZU25Nb2RQSWVJMk96emJvdnJNOTE2ME5KOWh6YzJRbWFyb3MyTUZNZE9vZWJqLTd2YTdiS2JqR3R0NWUxTUtWb3FjTkJjRnhLQnNFQUpIdjRLUzMxTy0xQUdRZ1h2RzhBbDNvdDVhNHR0VFNrN1BVWFRsM3VXeWd3?oc=5",
-   "fuente": "Telediario",
-   "fecha": 1798571340000
-  },
-  {
-   "titulo": "Protección Civil de Tabasco asegura más de 7 toneladas de pirotecnia en operativos coordinados - Diario Presente",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNblFMMEJsT21YRDd1NXQydXN4eklnQnROMFR2VXhGcHMxSjNCQkI1cmVCc05OVkpOdFNOM01pTmVBQjRIZkgwdVFFTmlQY1JFSzFQY2RtangxMU95c2s5RmVvZk5qVHN0LXlGQy01ZG5zd0tlc0E5cmZqRF9xa2NGdi1nQXBDMWJ6WmdXalhmN2xfN0tiM09DVU1WbHFVM05YYTBtYnFnOFN3V1htWmhB?oc=5",
-   "fuente": "Diario Presente",
-   "fecha": 1798570800000
-  },
-  {
-   "titulo": "EN 2026, LA CNPC REFRENDÓ SU COMPROMISO DE COORDINACIÓN, PREVENCIÓN Y PREPARACIÓN PARA FORTALECER LA PROTECCIÓN CIVIL EN MÉXICO - Gob MX",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQellwRUR1RURJOERaaldDaXhCVFBZaVZJbWNvYVppWFNHQ0RUdE9hVjUxeFdSTG9qcTA0SkpTZENTaWpCRy1ubWNuYWtUQXFHLUxNN1paYzFON3c0NlI1OGtNUWREbmRBbm1lU0hDVExDSHVDcnVyNUg4ZDJkaWZzNFEtSl84dUE1enJaS1NaXzhiWUFlZWZuX3VoWEtSbXplMl9XWHpuUkhMQW4wVE03eEpXTGEzdktUUlJRek55a01FU3FYbHBLY082eUp4OXJjQXc5UzJnUWZfN0JqRmR4RUo4clEwWmQwTl9pbA?oc=5",
-   "fuente": "Gob MX",
-   "fecha": 1798570761000
-  },
-  {
-   "titulo": "Más de 70 millones participaron en simulacros nacionales durante 2026 - InformaOriente",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSzljZm9vVDQtLVo0NG16MFNKX3ZrSGNyTDNTdFlVbldwdmFQZDEwa3BGd3RQRndsV0xHenczNG03YTNDcXRON1VibjYwaGNlNFliLXRoZ0RlRno3NnFIT2Rvb01fM1FxWDAxWVgyU185Z1dRUlpDM3lSb2YySkdfSldpUUVqa0JWTDJGVlJGSDZPZWtaZmlCQjdkdVo3ZmRkNjBsOFU3SVdoMU1Tdm5iaDNIdHRvVU0?oc=5",
-   "fuente": "InformaOriente",
-   "fecha": 1798570515000
-  },
-  {
-   "titulo": "Más de 70 millones participaron en simulacros nacionales durante 2026 - Noventa Grados",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYlQyLUtReHNpYTB6VE9qbFdZQW1ON09mcTVpU2lETm50bVFZV0VZQ2wtUDlraUIzUnhjaXVYTEgySzcwVFFOVlhhVnR4NmJPdWZVQ0lQNXZYZkd1YlhOblZnX1lNV25BRGowRzc3SFVSWkZvT2dXM2pHWmJJcmFJOS05QUd3aUNqZko0ZW1nbDhDVTRFVlp1UjRGdUdaZHJSaGgwSnpJVVgtaU85Wl9DSi1qQ05oUQ?oc=5",
-   "fuente": "Noventa Grados",
-   "fecha": 1798570515000
-  },
-  {
-   "titulo": "Activan alerta naranja y amarilla por frío en CDMX - El Universal",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdTBwS3VjQjdvQzQ3V0F3R19nQmcwNS00SVpJVVlVbC1qcnVPZTYydmp5RFdHdnZaOUlVbzI3ZW84dEJNZGpkVjNKUG1URE5ndWZxZExMa0tnRDZBeUp2eGRMeFF5RU50cWJYOGJFSkd6dm0wcWIybDJIVHNTTDlpcGpzakdrRlA0OGM0T0s5QmY0ZU9TYVdfZE1yS3VEcTFVRHljYVdIcXQzRjA5aXFab2pFaWlVaDNnMDBSOVc4dmpqb2tsRXF1cmhQVdIB3wFBVV95cUxQLTFpaDEwZUw1Z2F3NjBKRGdxS1ppWlpxSHdHRllKWF9pZnZ6ZzV0b3lwZzB1OTdlWWdBQXhyU2o4WFl0WGtWV1h0ZDJBYUVDaXRZZWh0aE5VUmN5WHM2dGswcU9mNXEzaEVWdEFqSkZXYVpUUnNzaDhZZm54WF82cy1BRjRHWWZ4WjliSWNWUnZLR0F0SHVzWURwMDIyX1dXSmZfdXVrd0pGeF84YmFmNzRoYzZGbzhrcmdZR2xOT1MtcC1iVl91czVnRzc1elJ2MUxWZjhYY241Sk9HakNJ?oc=5",
-   "fuente": "El Universal",
-   "fecha": 1798569854000
-  },
-  {
-   "titulo": "Protección Civil reporta más de 70 millones de participantes en simulacros y 25 misiones de emergencia durante 2026 - ContraRéplica",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUENvR3ZjdFFTcGZOczZ4RWZ1SUZCbnFhU2NZVlRMM21WNmtyUGV4alBnN05VVUY5ZzVMdWptYW5VaFp1ZE5SRGd5VHl5Y1lQNDI3MHZ6a2dITmgtb3FYRXY5OVJENzY3OWEyOUpSTGIydDQ2MGVzZVhiQnBheUNDc2VjNm9ZNmRkSzFSOWpGZHYzRERHOHRiUXhaMjQtR05JemJfTU8ycFl3ZTFhdzRtSVVwSUhHNkhnXzZWdGZ6WVZiY2tEM1Y0d0M4ajhtejJFOE0zajlqREo1Z1J1QVk0WGRYMUxpdUFlZ3BmS3lKZ0Y2ajA?oc=5",
-   "fuente": "ContraRéplica",
-   "fecha": 1798569153000
-  },
-  {
-   "titulo": "CDMX recibirá el Año Nuevo 2027 con bajas temperaturas - El Universal",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYXVoS1RNajg2RDdpQ0NqQnlEZ1hNeU1qSnFnZ09kRFFuSWFCSW92VjJqWFpWY3dTQWFZR21fU2N0MFlFenB3M1IzdEwwSWFOWUJqaDNzVmttNUd4cHNKQ0pzTVhnYkN6cW0wT001LVc0NjJjUE5kMlVNSGdxeWswcHBsR3h5V1YxMmZyV1lnTzFkZHc5eGJ5TTBIeVJMUjhNaEZ6LWUwbHpmcFd1ekRZSS1DSDQwaDhETzNuZnM4OWI2bE9VZVQ3cXJjRHJ6MWNUNlFoaVhvNzA1Sl9aUEpsZlRR0gH2AUFVX3lxTE5zZDVWYm9nT3ltM2EwR0VNdHhzYVROVC03WUdDVXlLMTBoTWRLdEFmRV9HLThPYUwtaEd1YjhZX2tySmJpRW50bDR6QmNPQ0VqWE85VHk5cUdlSFUzNmM5NkhFZEthUWpVZFNZSzhTU1ZZaUVXUXcyWlItMnFRWlZVbWFVU3hWT0lPblo1Mi10S08yLWZXdllCVjc2bjF0NzNMRXNUcHJBZ1Ytd3RDM0pTMUR1X0NwazZwSGpNTU9HV21BNktXYUxDWFRPRnY1SVVGY1JqeXlfUmFEaTlGMEQ5WE1tVFUwX25LNGM2d2Y3NEhybGpLdw?oc=5",
-   "fuente": "El Universal",
-   "fecha": 1798566870000
-  },
-  {
-   "titulo": "Aviso Especial por Dos Días de Heladas y Temperatura de 2 Grados en CDMX - N+",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNM195U19sSU5YcjJpd25mUlNXTHVBZmQ5ZERXMlpibEpVaUVSNXd5RFUtYldibkpuTnkxc1RjQml3bl9md0g2SXhNeG5nc0ZzY2t3enFib1d6WHcyMEc2LVF4elBYZ2VKX0VSNjBoTHpoMjA3VVhEQ2VLUXQ4Si1GejdDSG5aZjVORFVxLUREX3hkNVFXMHBwNTR1emVzZ3RoazNEQXZ4cTc5U2RYRmVRZ3NPcmFMZVg2LUpBMUZpSXlvRHFJRDJROHN5XzZyMzR0M3RTbS01S0xZVUxLU1RZWXBoU3dqUQ?oc=5",
-   "fuente": "N+",
-   "fecha": 1798565878000
-  },
-  {
-   "titulo": "Alertan por heladas en Año Nuevo en la CDMX - Excélsior",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdmt1eVItN1hDMTVDWWRzcWwxZk8tRDhvUnBLemR5SG4ybThlUkZrX1ZEcU9wSGNSbWpITXdZOGpmRnlFTU5Vb0hCU1BCNGpmNEM0N2xvYU04WkZXeW82UHlCR0xyS3YzUl9ackpCWFFLQ3VvZHhsUnE4S3RfVVNUX2E1MGxncUJybVJHaVphcXJRZDV5aVFINzhqa9IBoAFBVV95cUxPdGlnYlZHUFhRNlVNME93ZURyVWNwYmJFUUU3Z2xNdGxsTnFvMUxoYlpFVWIzS242OUxHaDNfV1N5dnRKSnZDWG5mTlVPR3lyUmpDMUY0Mkl4c05DYVlIcVdTeGs5M2hBYzBHZ0pzeG9jOHZUdWlfQWlfNVcyeEx0eUhtTWhSUF9sLWc0OFJRNEh0LVZWWGE0WGMxOGJqdFpw?oc=5",
-   "fuente": "Excélsior",
-   "fecha": 1798565685000
-  },
-  {
-   "titulo": "Protección Civil refuerza vigilancia en carreteras de Jalisco por fin de año - Quadratin Jalisco",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR2FTcmJGS09iYUZfbFJ1ZUdyQjZVS05yZmRac1h6eXpxV2EwS2t5VjA1WkFhM0JXa2FORGpmYmp5cXBsYmY1M2hFNlFzdGxYMzR6MHRpazZnYXBPXzBzYllma2lZRktOQTNSNmdYNDVRc1pRRGYzYWtweTBfaVN0SkFDODk4YjJ2eVFnMF9qN2VWZGZjNEl0V0FuVnc3YXl1dGJqZllSRktmbFF6V2lvWE04aGdZRWFtM3c?oc=5",
-   "fuente": "Quadratin Jalisco",
-   "fecha": 1798565580000
-  },
-  {
-   "titulo": "Tras mañana fría, CDMX espera ambiente cálido y temperaturas de hasta 22 grados este martes 29 de diciembre - Diario de México",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbVlsb1k2RERMTFRGcVhJemVja1N2b19HZVVwc1R0VEpJd1JsMldVNEVTaHozUVJNODV5bWt6NUhrUVRuWmdoeU80aURJNGJJTlJYQXpJRkFPV0VDUnEwNkJBX2ZkcGwzajVackJQYTBnQlg3OEY2VmhyS1ZDQ2RkNWhfVUx4OU16V0RoeFRIM1FFZ2dWRlJ0dUtrWTljanAyR0xSdEtEMENhaFhvU28ybjE2RUdPQnR1enBuVXQtbDluRXE2QWpBN0FDcE9RNUXSAdQBQVVfeXFMUExjSWdWZWs3UFNLcVBYRUZjWUxDVTRvcTFDNlpnUjZKZUVhSk1pMkYtNlhsaE5XNkJqMmdIdzBKekVMUGJWOFdjeS03TldGQWNrYWQtRUVNd0tveXRIUHZIYWxCc0ItZHRtVUZoQWh4X0h1MS1tM1o5bUFjU3RMcnlMcU1ncUVTNGhSZXhndVE4S1VhTlhnZXh3NU5pOUEyWVhzaTUzekhGOWw4UmxVSTBOU0FiUXljWXNIMTZnXzFqR0tNWXowMWNNR194Ni00eVlzQ3M?oc=5",
-   "fuente": "Diario de México",
-   "fecha": 1798561239000
   }
  ]
 }
