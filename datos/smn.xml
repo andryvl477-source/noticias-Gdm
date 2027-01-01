@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed generado="1798774955602">
+<feed generado="1798806718479">
 <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-    <identifier>avisossmn-lluvias-528</identifier>
+    <identifier>avisossmn-lluvias-530</identifier>
     <sender>smn.conagua.gob.mx</sender>
-    <sent>2026-12-31T11:00:00-06:00</sent>
+    <sent>2027-01-01T06:00:00-06:00</sent>
     <status>Actual</status>
     <msgType>Alert</msgType>
     <scope>Public</scope>
@@ -14,13 +14,55 @@
         <event>Aviso de Lluvias</event>
         <responseType>Execute</responseType>
         <urgency>Future</urgency>
-        <severity>Moderate</severity>
+        <severity>Severe</severity>
         <certainty>Possible</certainty>
-        <effective>2026-12-31T11:00:00-06:00</effective>
-        <expires>2027-01-01T06:00:00-06:00</expires>
+        <effective>2027-01-01T06:00:00-06:00</effective>
+        <expires>2027-01-02T06:00:00-06:00</expires>
         <senderName>Servicio Meteorológico Nacional</senderName>
-        <headline>Corriente en chorro polar.</headline>
-        <description>A partir de la madrugada del viernes, se prevén lluvias fuertes (25 a 50 mm).</description>
+        <headline>Tercera tormenta invernal y frente frío núm. 16</headline>
+        <description>Se prevén lluvias muy fuertes (50 a 75 mm) y vientos muy fuertes en el transcurso de este día.</description>
+        <instruction>Extremar precauciones a la población en general en las zonas de los estados mencionados y atender las recomendaciones emitidas por las autoridades del Sistema Nacional de Protección Civil, en cada entidad.</instruction>
+        <web>https://smn.conagua.gob.mx/</web>
+        <contact>webmaster.smn@conagua.gob.mx</contact>
+        <parameter>
+            <valueName>Elaboró</valueName>
+            <value>Araceli  García Cruz</value>
+        </parameter>
+        <parameter>
+            <valueName>Revisó</valueName>
+            <value>Aram Nava</value>
+        </parameter>
+        <parameter>
+            <valueName>layer:Google:Region:0.1</valueName>
+            <value>Golfo de México, Pacifico Sur, Mesa de Norte</value>
+        </parameter>
+        <area>
+            <areaDesc>SON</areaDesc>
+            <polygon>31.52236,-112.77466 31.22836,-112.45606 30.38235,-111.45081 30.37288,-109.70947 30.83621,-109.35791 31.33363,-109.19248 31.33257,-111.07500 31.86220,-112.75906 31.52236,-112.77466</polygon>
+        </area>
+    </info>
+</alert>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>avisossmn-lluvias-529</identifier>
+    <sender>smn.conagua.gob.mx</sender>
+    <sent>2027-01-01T06:00:00-06:00</sent>
+    <status>Actual</status>
+    <msgType>Alert</msgType>
+    <scope>Public</scope>
+    <code>01</code>
+    <info>
+        <language>es-MX</language>
+        <category>Met</category>
+        <event>Aviso de Lluvias</event>
+        <responseType>Execute</responseType>
+        <urgency>Future</urgency>
+        <severity>Extreme</severity>
+        <certainty>Possible</certainty>
+        <effective>2027-01-01T06:00:00-06:00</effective>
+        <expires>2027-01-02T06:00:00-06:00</expires>
+        <senderName>Servicio Meteorológico Nacional</senderName>
+        <headline>Tercera tormenta invernal y frente frío núm. 16</headline>
+        <description>Se prevén lluvias intensas (75 a 150 mm) y vientos muy fuertes en el transcurso de este día.</description>
         <instruction>Extremar precauciones a la población en general en las zonas de los estados mencionados y atender las recomendaciones emitidas por las autoridades del Sistema Nacional de Protección Civil, en cada entidad.</instruction>
         <web>https://smn.conagua.gob.mx/</web>
         <contact>webmaster.smn@conagua.gob.mx</contact>
@@ -38,7 +80,9 @@
         </parameter>
         <area>
             <areaDesc>BC</areaDesc>
-            <polygon>32.48538,-117.12451 32.26868,-117.01868 32.26231,-116.92749 32.12897,-116.88753 32.04054,-116.88599 31.97946,-116.81791 31.97102,-116.76890 31.93189,-116.75715 31.84796,-116.59790 31.87129,-116.13098 32.21280,-116.29028 32.60424,-116.28481 32.53617,-117.10473 32.48538,-117.12451</polygon>
+            <polygon>32.52487,-117.12452 32.27625,-117.02637 32.26231,-116.92749 32.02511,-116.87256 31.99250,-116.76819 31.91326,-116.73523 31.84796,-116.59790 31.55353,-116.65833 31.46603,-116.57885 31.43449,-116.52174 31.37467,-116.48549 31.17829,-116.28479 30.98151,-116.33423 30.98386,-116.27106 30.87785,-116.18042 30.78823,-116.04034 30.63707,-116.02805 30.47390,-116.04034 30.36732,-115.99365 30.40651,-115.99466 30.45419,-116.02728 30.45134,-115.99536 30.42725,-115.97824 30.43814,-115.95732 30.49748,-115.99958 30.51146,-115.98925 30.49893,-115.99281 30.45809,-115.93367 30.41102,-115.93718 30.41059,-115.97161 30.38816,-115.98733 30.40286,-115.90851 30.35547,-115.83435 30.26300,-115.79041 30.14116,-115.79590 30.08770,-115.77805 29.96166,-115.80688 30.11662,-114.95544 30.79376,-115.07080 31.31610,-115.56519 31.82156,-115.75195 32.24068,-115.64209 32.62087,-115.79590 32.52487,-117.12452</polygon>
+<polygon>32.05667,-116.87987 32.05667,-116.87987</polygon>
+<polygon>32.05514,-116.87951 32.05514,-116.87951</polygon>
         </area>
     </info>
 </alert>
